@@ -1,0 +1,62 @@
+[
+ {
+  "order": 1,
+  "q": "What bin do piercing gloves go in?",
+  "a": "It depends on contamination. Gloves worn during a piercing procedure that have contacted blood or bodily fluids are clinical waste and must go in the clinical waste bag. Gloves worn for non-contaminated tasks (answering the phone, handling clean packaging) are general waste. Byelaws require all waste materials arising from treatment to be handled and disposed of as clinical waste."
+ },
+ {
+  "order": 2,
+  "q": "What happens to aftercare cotton buds and wipes?",
+  "a": "Cotton buds and wipes used to clean a piercing site or apply aftercare that have contacted blood or bodily fluids are clinical waste. They must go in the clinical waste bag, not general waste. Byelaws require all waste materials arising from treatment to be handled and disposed of as clinical waste. Only unused, non-contaminated cotton buds and wipes can go in general waste."
+ },
+ {
+  "order": 3,
+  "q": "How often should I clean the treatment couch?",
+  "a": "The couch must be wiped down between every client and thoroughly cleaned at the end of each working day. Byelaws require tables, couches, and seats used by clients to have a smooth impervious surface disinfected immediately after use and at the end of each working day. A disposable paper sheet must be used and changed for each client. Between clients, wipe with hot, soapy water and dry thoroughly."
+ },
+ {
+  "order": 4,
+  "q": "What is the difference between cleaning and disinfection?",
+  "a": "Cleaning removes visible dirt and contamination\u2014using detergent and warm water. Disinfection kills most microorganisms\u2014using bactericides, fungicides, and viricides. Cleaning must happen before disinfection; you cannot disinfect a dirty surface. For high-risk treatment surfaces, clean first, then disinfect with bleach solution (1000 ppm available chlorine). For non-disposable equipment that contacts blood and cannot be sterilised, 70% alcohol Isopropanol (IPA) is appropriate."
+ },
+ {
+  "order": 5,
+  "q": "How should I clean up a blood spillage in my piercing studio?",
+  "a": "Prevent access to the area. Put on apron and gloves. Apply disinfectant granules to congeal the spill, or make up disinfectant solution at 10,000 ppm available chlorine and leave for at least two minutes. Use scoop and scraper or disposable paper towels to pick up congealed material and place in appropriate waste bag. Clean area thoroughly with disinfectant solution and dry. Dispose of equipment and PPE in waste bag. Damp-mop the affected area. Do not use mops to clean up blood."
+ },
+ {
+  "order": 6,
+  "q": "What sharps container do I use for piercing needles?",
+  "a": "Piercing needles must go in a sharps container that meets UN 3291 and BS7320 standards. Orange-lidded sharps containers are the standard for piercing needles not contaminated with medicines. Byelaws require needles to be placed after use in separate, covered, leak-proof boxes designed for the purpose . Never place sharps containers in waste bags."
+ },
+ {
+  "order": 7,
+  "q": "How full should a clinical waste bag be before I change it?",
+  "a": "Bags and bins should only be filled to three-quarters full. Overfilling increases the risk of splitting and spillage. Waste bags should be sealed securely and marked with a point of origin label prior to disposal. They should be used in foot-operated pedal bins."
+ },
+ {
+  "order": 8,
+  "q": "Can I put piercing jewellery packaging in general waste?",
+  "a": "Yes, if it has not been contaminated with blood or bodily fluids. Packaging from sterile jewellery that has been opened and the jewellery removed is general waste\u2014provided the packaging itself has not contacted the piercing site or bloodied items. If packaging has been in contact with a contaminated glove or bloodied wipe, it becomes clinical waste."
+ },
+ {
+  "order": 9,
+  "q": "Do I need a licensed waste carrier for my piercing studio?",
+  "a": "Yes. Waste should be collected on a regular basis by a licensed waste management contractor. Clinical waste must be transported by a registered waste carrier. You must retain waste transfer notes and make them available for inspection. The carrier must provide documentation identifying the type of waste, quantity, and transfer details."
+ },
+ {
+  "order": 10,
+  "q": "How should clinical waste be stored before collection?",
+  "a": "Waste should be kept in a rigid-sided, fire retardant holder or container with a foot-operated lid, out of the reach of children and unauthorised personnel. Waste should be stored in a labelled, lockable or secure, vermin-proof storage space for collection, on a well-drained, impervious hard standing floor, with wash-down facilities. Sharps containers must never be left in areas where clients may have open access."
+ },
+ {
+  "order": 11,
+  "q": "What should I do if a clinical waste bag splits or leaks?",
+  "a": "Waste should be double bagged where the exterior of the bag is contaminated or the original bag is split, damaged, or leaking. Do not attempt to decant waste into another bag. Place the damaged bag inside a second, intact bag, seal it securely, label it, and dispose of it through your licensed waste contractor. Document the incident and review your bag-handling procedures."
+ },
+ {
+  "order": 12,
+  "q": "Do I need written cleaning and waste procedures for my studio?",
+  "a": "Yes. Local authority byelaws and inspection frameworks expect premises to have documented cleaning and waste arrangements. A written policy demonstrates compliance and ensures all staff know what to do. It should cover: cleaning frequency schedules, disinfection products and methods, waste segregation rules, container selection, storage requirements, and collection arrangements. Environmental Health Officers increasingly ask to see these documents during inspection."
+ }
+]
