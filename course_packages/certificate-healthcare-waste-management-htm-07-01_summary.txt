@@ -1,0 +1,273 @@
+TITLE: Certificate in Healthcare Waste Management: HTM 07-01 Compliance, Auditing & Sustainable Practice Across Healthcare Sectors
+META: Comprehensive HTM 07-01 certificate course. Colour coding, waste hierarchy, audits, consignment notes, 20:20:60 targets & EHO inspection. 25-module certified training.
+KW_ALL: HTM 07-01 healthcare waste management course, healthcare waste certificate UK, clinical waste management training, HTM 07-01 compliance course, healthcare waste colour coding chart, clinical waste segregation training, healthcare waste audit course, consignment note healthcare waste, offensive waste tiger bag training, 20:20:60 waste segregation target, healthcare waste duty of care, EHO healthcare waste inspection, what is HTM 07-01 healthcare waste guidance, how to segregate clinical waste UK healthcare, healthcare waste consignment note requirements, NHS 20:20:60 waste target explained, healthcare waste pre-acceptance audit
+MODULE 1 | The Legal Framework for Healthcare Waste: Duty of Care, HTM 07-01, and the Regulatory Landscape
+DESC: Every healthcare waste producer in the UK operates within a complex regulatory framework that determines how waste must be classified, segregated, stored, transported, and disposed of. This module establishes the legal foundation for everything that follows.
+
+You will learn the primary legislation and guidance governing healthcare waste: the Environmental Protection Act 1990 and your Duty of Care; the Controlled Waste Regulations; the Hazardous Waste Regulations (England and Wales) or Special Waste Regulations (Scotland); and HTM 07-01, the regulatory waste management guidance for all health and care settings in England and Wales [citation:8].
+
+HTM 07-01 covers waste classification, segregation, storage, packaging, transport, treatment, and disposal [citation:8]. The 2023 version replaced the 2013 edition and details the environmental benefits of safe management and disposal, presenting opportunities for cost savings, safer working practices, and reducing carbon emissions [citation:1].
+
+The module explains the role of the Environment Agency as the primary regulator overseeing secure management of clinical waste, and the role of Environmental Health Officers in local authority inspections. You will learn the consequences of non-compliance: enforcement action, fines, prosecution, and reputational damage.
+
+The module concludes with a practical exercise: mapping the regulatory obligations that apply to your specific healthcare setting and documenting them in a format you can retain for inspection.
+MODULE 2 | Waste Classification Under HTM 07-01 and WM3: Clinical, Hazardous, Offensive, and Municipal
+DESC: Correct classification at the point of production is the single most important determinant of whether your waste is handled, treated, and disposed of legally. This module teaches you the HTM 07-01 and WM3 classification framework.
+
+Healthcare waste is classified into distinct categories: infectious waste, highly infectious waste, sharps waste, pharmaceutical waste, cytotoxic and cytostatic waste, and offensive waste [citation:21]. Clinical waste is defined as waste from a healthcare activity that contains viable microorganisms or their toxins known or reliably believed to cause disease, contains or is contaminated with a medicine containing a biologically active pharmaceutical agent, or is a sharp or body fluid contaminated with a dangerous substance [citation:8].
+
+Offensive waste is waste that is not clinical waste, contains body fluids, secretions, or excretions, and falls within specific List of Waste codes [citation:8]. The distinction between clinical and offensive waste depends on whether the waste poses an infection risk—offensive waste is non-infectious but may cause offence.
+
+You will learn the hazardous waste definitions and the critical rule: failure to segregate cytotoxic and/or cytostatic medicines from other medicines will mean that the entire medicinal waste stream needs to be classified as hazardous [citation:4].
+
+The module includes a classification decision tree and a comprehensive item-by-item guide covering the most common healthcare waste items.
+MODULE 3 | The HTM 07-01 Colour-Coding System: Every Stream, Every Container, Every Rule
+DESC: The HTM 07-01 colour-coding system is the UK standard for healthcare waste segregation. It is not optional—it is the framework that determines whether your waste is treated correctly or rejected at the waste facility.
+
+This module teaches you every waste stream and its corresponding colour code. Yellow bags are for infectious waste requiring incineration, including anatomical waste, diagnostic specimens, and reagent or test vials containing chemicals [citation:4]. Orange bags are for infectious waste suitable for alternative treatment—waste that must not contain anatomical waste, chemicals, or medicines [citation:2]. Tiger bags (yellow with black stripes) are for offensive/hygiene waste, which may be landfilled or sent to municipal incineration/energy-from-waste [citation:2][citation:4]. Purple containers are for cytotoxic and cytostatic waste [citation:4]. Blue containers are for non-hazardous medicines [citation:8]. Red containers are for anatomical waste [citation:8]. Black bags are for domestic/municipal waste.
+
+The module explains the critical distinction between yellow and orange streams: yellow requires incineration, orange may be treated by alternative methods such as chemical or heat-based disinfection [citation:2]. Using the wrong stream either wastes money (over-treatment) or creates compliance failure (under-treatment).
+
+The module concludes with a comprehensive colour-code quick-reference chart suitable for display in any healthcare setting.
+MODULE 4 | Sharps Waste Management: Containers, Colour Codes, and Safe Disposal Protocols
+DESC: Sharps are the highest-risk waste stream in any healthcare setting. They carry the risk of needlestick injury and bloodborne virus transmission—hepatitis B, hepatitis C, and HIV. The regulations governing their disposal are specific, mandatory, and non-negotiable.
+
+This module covers the complete sharps waste lifecycle. You will learn the colour-coding system for sharps containers. Yellow-lidded containers are for sharps contaminated with or containing medicines or chemicals, including needles used for injections and syringes containing pharmaceutical residues [citation:20]. Orange-lidded containers are for sharps not contaminated with medical products but often with an infection hazard, such as phlebotomy needles and blood sample collection equipment [citation:20]. Purple-lidded containers are reserved exclusively for sharps contaminated with cytotoxic/cytostatic medicines [citation:20].
+
+Sharps containers must have a handle (small community boxes do not require a handle) and a temporary closure mechanism, employed when the box is not in use. They must be disposed of when the manufacturer's fill line is reached, and labelled with point of origin and date of assembly and disposal [citation:8].
+
+You will learn safe handling protocols: dispose of sharps immediately at the point of use; never recap needles without a safe recapping device; keep containers on temporary lock between uses; never attempt to retrieve items from a sharps container [citation:20].
+
+The module includes a sharps container audit checklist and a needlestick injury response protocol.
+MODULE 5 | Infectious Waste: The Yellow and Orange Streams Explained
+DESC: Infectious waste is the largest and most complex waste stream in healthcare. It requires segregation into either the yellow stream (for incineration) or the orange stream (for alternative treatment), depending on its composition.
+
+This module explains the distinction between yellow and orange infectious waste. Yellow bags are for infectious waste requiring incineration: anatomical waste, diagnostic specimens, reagent or test vials containing chemicals, and waste contaminated with cytotoxic/cytostatic medicines [citation:4]. Orange bags are for infectious waste suitable for alternative treatment: waste that must not contain anatomical waste, chemicals, or medicines [citation:2].
+
+The module covers the treatment options for each stream. Yellow stream waste must be incinerated. Orange stream waste may be treated by chemical or heat-based disinfection as an alternative to incineration [citation:2]. The choice between streams has significant cost and environmental implications—orange treatment is generally less carbon-intensive than incineration.
+
+You will learn the practical decision rules for common healthcare waste items: dressings, swabs, PPE, tubing, bags, and other infectious waste. The module includes a decision tree for yellow versus orange stream selection.
+
+The module concludes with a review of the NHS 20:20:60 target and how correct infectious waste segregation contributes to achieving it [citation:3].
+MODULE 6 | Offensive/Hygiene Waste: The Tiger Bag Stream and the 20:20:60 Target
+DESC: Offensive/hygiene waste is the middle ground between clinical waste and general waste. It is non-infectious waste that may cause offence due to its appearance, odour, or wetness. Correct segregation of offensive waste is critical to achieving the NHS 20:20:60 target and reducing unnecessary incineration.
+
+This module covers the offensive waste stream in detail. Offensive waste is waste that is not clinical waste, contains body fluids, secretions, or excretions, and falls within specific List of Waste codes [citation:8]. In England, these wastes are put into yellow bags with a black stripe, otherwise known as 'tiger' bags [citation:2].
+
+Energy from waste (municipal waste incineration) or landfill are acceptable disposal methods for carefully segregated offensive hygiene wastes [citation:2]. This is significantly cheaper and less carbon-intensive than incineration.
+
+The NHS Clinical Waste Strategy sets the 20:20:60 target: 20% or less of healthcare waste to high-temperature incineration, 20% or less to alternative treatment, and 60% or more to energy-from-waste or offensive waste [citation:3]. Achieving this target requires rigorous segregation of offensive waste away from clinical streams.
+
+You will learn the practical decision rules for offensive waste: used non-infectious PPE, sanitary waste, nappies, couch roll, and non-infectious items contaminated with blood and other body fluids [citation:21]. The module includes a 20:20:60 compliance checklist.
+MODULE 7 | Cytotoxic and Cytostatic Waste: The Purple Stream and High-Temperature Incineration
+DESC: Cytotoxic and cytostatic medicines are classified as hazardous waste and require specialist disposal. Every item contaminated with these substances must be segregated into the purple stream and sent for high-temperature incineration.
+
+This module covers the cytotoxic/cytostatic waste stream. Cytotoxic and cytostatic medicines are classified as hazardous waste. Failure to segregate cytotoxic and/or cytostatic medicines from other medicines will mean that the entire medicinal waste stream needs to be classified as hazardous [citation:4].
+
+Purple and yellow striped bags and purple-topped sharps bins are for cytotoxic/cytostatic waste. The bags are for IV tubing and other items contaminated with the drugs [citation:4]. Wastes containing cytotoxic or cytostatic medicines require high temperature incineration (at temperatures greater than 1,000°C) [citation:2].
+
+The module explains the definition of cytotoxic/cytostatic waste: it is defined by hazard properties associated with cell damage—HP6 acute toxic, HP7 carcinogenic, HP10 toxic for reproduction, HP11 mutagenic, and potentially HP5 specific target organ toxicity [citation:26]. Medicines without these hazard properties are classified as non-hazardous wastes [citation:26].
+
+You will learn practical protocols for identifying cytotoxic waste, segregating it correctly, and ensuring it reaches a suitably permitted high-temperature incineration facility. The module includes a cytotoxic waste decision tree.
+MODULE 8 | Medicinal Waste: Blue Containers, Non-Hazardous Medicines, and Pharmaceutical Segregation
+DESC: Medicinal waste is a significant waste stream in healthcare settings, ranging from expired pharmaceuticals to partially used syringes. Correct segregation of medicinal waste—distinguishing between cytotoxic and non-cytotoxic—is essential for compliance and cost control.
+
+This module covers the medicinal waste streams. Blue boxes/containers are for non-hazardous pharmaceuticals (no sharps), including time-expired, surplus non-hazardous medicines [citation:8]. Yellow containers are for infectious waste contaminated with non-hazardous pharmaceuticals or chemicals [citation:8]. Purple containers are for cytotoxic/cytostatic medicines [citation:4].
+
+The module explains the critical rule: failure to segregate cytotoxic and/or cytostatic medicines from other medicines will mean that the entire medicinal waste stream needs to be classified as hazardous [citation:4]. This has significant cost and compliance implications—a single cytotoxic item in a blue container contaminates the entire stream.
+
+You will learn the classification of specific medicines: which are cytotoxic/cytostatic, which are non-hazardous, and which fall into the 'mirror hazardous' category where classification depends on concentration [citation:23].
+
+The module includes a medicinal waste decision tree and guidance on managing expired stock, surplus medicines, and patient-returned medicines.
+MODULE 9 | Anatomical Waste: Red Containers and Recognisable Human Tissue
+DESC: Anatomical waste is the most heavily regulated waste stream in healthcare. Recognisable human tissue requires specialist disposal through incineration only, in dedicated red-lidded containers.
+
+This module covers the anatomical waste stream. Anatomical waste/full blood bag and blood preserves go in UN approved red lidded containers for incineration only [citation:8]. Red containers are used exclusively for anatomical waste—recognisable human tissue, body parts, and blood bags [citation:23].
+
+The module explains what constitutes anatomical waste: recognisable human tissue, organs, limbs, and other body parts. This includes waste from theatres, mortuaries, and diagnostic procedures. Non-recognisable tissue may be classified differently depending on its infectious status.
+
+You will learn the specific requirements for anatomical waste storage, transport, and disposal. Red containers must be rigid, leak-proof, and clearly labelled. They must be incinerated at a suitably permitted facility.
+
+The module covers the distinction between infectious anatomical waste and non-infectious anatomical waste, and the documentation requirements for each. The module includes an anatomical waste protocol template.
+MODULE 10 | The Waste Hierarchy and Sustainable Healthcare Waste Management
+DESC: HTM 07-01 is not just about compliance—it is about sustainability. The waste hierarchy—reduce, reuse, recycle, recover, dispose—is central to the guidance, and the NHS Clinical Waste Strategy sets ambitious targets for reducing carbon emissions and improving resource efficiency.
+
+This module covers the waste hierarchy as it applies to healthcare. HTM 07-01 outlines the Principles of Sustainable Waste Management, describing the core components of the Waste Hierarchy [citation:21]. The guidance aims to transform the management of clinical waste by eliminating unnecessary waste, finding innovative ways to reuse waste, and ensuring waste is processed in the most cost-effective, efficient, and sustainable way [citation:21].
+
+The NHS Clinical Waste Strategy includes a target for 55% of non-clinical waste to be reused, recycled, or composted by 2031, alongside the 20:20:60 clinical waste segregation target [citation:22]. Delivering a Net Zero NHS aims to achieve net zero for carbon emissions controlled by the NHS directly by 2040 and for emissions the NHS can influence by 2045 [citation:21].
+
+You will learn practical strategies for applying the waste hierarchy in your setting: reducing unnecessary waste generation, reusing equipment where safe, recycling non-clinical waste, and recovering energy from appropriate waste streams.
+
+The module includes a waste hierarchy assessment tool for healthcare settings.
+MODULE 11 | Waste Minimisation, Segregation, and Storage: Practical Implementation
+DESC: Correct classification and colour coding are meaningless without practical implementation at the point of care. This module covers the operational realities of waste minimisation, segregation, and storage in healthcare settings.
+
+You will learn the principles of waste minimisation: eliminating unnecessary waste at source, choosing products with less packaging, and right-sizing containers to avoid overfilling. HTM 07-01 emphasises the waste hierarchy through procurement practices, and the elimination, minimisation, recycling, and recovery of waste [citation:28].
+
+The module covers segregation at source: always dispose of waste immediately and as close to the point of use as possible, into the correct segregated colour-coded UN 3291 approved waste bag or container [citation:8]. Waste bags must be no more than 3/4 full and no more than the UN approved weight, and use a ratchet tag/or tape using a 'swan neck' to close [citation:8].
+
+Storage requirements are specific: store all waste in a designated, safe, lockable area while awaiting uplift. Uplift schedules must be acceptable to the care area, and there should be no build-up of waste receptacles [citation:8].
+
+The module includes a waste station setup guide and a daily storage compliance checklist.
+MODULE 12 | Container Selection, Labelling, and Packaging: UN 3291 and Beyond
+DESC: The right container in the right place with the right label is the foundation of compliant healthcare waste management. This module covers container selection, labelling requirements, and packaging standards.
+
+You will learn the UN 3291 standard for healthcare waste containers. Waste bags and containers must be UN approved [citation:8]. Sharps containers must meet specific standards for puncture resistance, closure mechanisms, and labelling.
+
+The module covers labelling requirements. Container labels should clearly identify the waste type(s) present within. The container should be tagged or labelled in a manner that identifies the facility and place of origin. This is required by waste management facilities in accordance with duty of care.
+
+Sharps containers must be labelled with point of origin and date of assembly and disposal [citation:8]. Where re-usable sharps containers are used, organisations must have a protocol in place to assure themselves of safe use and reprocessing [citation:8].
+
+You will learn the practical steps for assembling containers correctly, completing labels, and sealing bags using the swan-neck technique. The module includes a container selection guide and a labelling compliance checklist.
+MODULE 13 | Waste Audits: Internal Monitoring and Pre-Acceptance Audit Requirements
+DESC: Waste audits are not optional. The Environment Agency requires healthcare waste producers to conduct internal audits, and waste treatment facilities require pre-acceptance audit reports before accepting waste. This module covers both types of audit.
+
+The Environment Agency is explicit: healthcare practices producing waste must make sure they rigorously segregate their wastes at source. They must check and confirm through an audit that they are doing this on an ongoing basis [citation:2]. As part of waste pre-acceptance procedures, waste facilities must obtain and assess the results of waste audits carried out at producer premises [citation:2].
+
+The audit report must include a comparison of practice with the requirements of HTM 07-01 and WM3. For example, the medical practice should have an acceptable and working definition of cytotoxic and cytostatic waste where applicable, and an offensive waste stream for healthcare waste rather than municipal wastes from lavatories [citation:17].
+
+You will learn how to conduct an internal waste audit: what to check, how to document findings, and how to feed results into continuous improvement. The module covers audit frequency, methodology, and the key performance indicators that regulators expect.
+
+The module includes a comprehensive audit checklist and a template audit report.
+MODULE 14 | Consignment Notes, Transfer Notes, and Waste Documentation
+DESC: Documentation is what proves your compliance. Every waste transfer must be accompanied by the correct paperwork, and every producer must retain records for the required period. This module covers the complete documentation lifecycle.
+
+You will learn the requirements for waste transfer notes and consignment notes. Consignment notes must include a full written description of the waste including correct EWC code, segregation method, and quantities. Hazardous waste requires consignment notes tracking waste from producer through collection to disposal.
+
+The module covers the List of Waste (LoW) codes and EWC codes. Some wastes are given two or more LoW codes. If you receive multi-coded wastes, your site must have a permit that allows you to receive all of the individually identified LoW codes. If you move waste specified in the table from one site to another, you must include all of the LoW codes relevant to the waste on the consignment note or transfer note [citation:2].
+
+You will learn record retention requirements: consignment notes must be retained for the mandatory period (typically three years for hazardous waste). The module explains how to organise documentation so it can be produced instantly during an inspection.
+
+The module includes a documentation checklist and a template record-keeping system.
+MODULE 15 | Working with Waste Carriers and Treatment Facilities
+DESC: Your waste carrier and treatment facility are critical partners in your compliance. If they are not licensed, or if the waste is not suitable for their permit, you are liable. This module covers how to choose, work with, and audit your waste chain.
+
+You will learn the legal requirements for waste carriers. Clinical waste must be transported by a registered waste carrier. You must check with the Environment Agency that your contractor is licensed to carry and dispose of the types of waste you are producing.
+
+The module covers waste pre-acceptance requirements. Before waste arrives at a treatment facility, the operator must get a representative waste pre-acceptance audit report from the waste producer. The audit report must include general information about the practice, a comparison with HTM 07-01 and WM3, and details of waste types and quantities [citation:17].
+
+You will learn how treatment facilities assess waste suitability: they must technically assess the suitability of the wastes for on-site treatment or transfer to make sure they can meet permit conditions. They must not accept wastes which are not suitable [citation:17].
+
+The module includes a waste carrier audit checklist and guidance on what to do if a collection is rejected.
+MODULE 16 | Healthcare Waste Policy: Developing and Implementing a Compliant Framework
+DESC: A written waste policy is the foundation of compliance. It demonstrates that you have thought systematically about waste streams, container selection, storage, collection, training, and audit—and it is the first thing an inspector will ask to see.
+
+This module covers the development of a healthcare waste policy. All healthcare organisations should have a waste policy that specifies how they manage waste and identifies who is responsible for it [citation:9]. The policy should cover: waste classification and segregation procedures; container selection and labelling; storage requirements; collection arrangements; training and competency; audit and monitoring; and incident response.
+
+The module explains the key components of an effective policy: clear roles and responsibilities, accessible procedures, regular review, and integration with infection control and health and safety policies.
+
+You will learn how to implement the policy: training staff, displaying quick-reference guides, conducting audits, and reviewing and updating the policy when regulations or operations change.
+
+The module includes a template waste policy that you can adapt for your setting, and a policy implementation checklist.
+MODULE 17 | Staff Training and Competency: Building a Waste Safety Culture
+DESC: Waste compliance is only as good as the people doing it. If staff do not know which bin to use—or do not care—your waste stream will be contaminated and your organisation will fail inspection. This module covers how to train staff and build a culture of waste safety.
+
+The NHS Clinical Waste Strategy emphasises that all NHS staff should understand their waste management responsibilities and the compliance standards required of them. Improving staff knowledge and skills around compliance requirements and accountabilities is a strategic priority [citation:27].
+
+You will learn how to deliver effective waste training: short, practical sessions covering colour codes, segregation rules, container selection, and incident response. The module covers training techniques for different learning styles and how to check understanding through observation and questioning.
+
+The module addresses the challenges of staff turnover, agency staff, and locum workers. You will learn how to ensure all staff—permanent, temporary, and contracted—understand their waste responsibilities.
+
+The module includes a training session template, a competency assessment checklist, and a quick-reference guide for display at waste stations.
+MODULE 18 | Infection Prevention and Control: The Link Between Waste and Infection Risk
+DESC: Waste management and infection prevention are inseparable. If waste is mishandled, infection control is compromised. If infection control is weak, waste will be contaminated and dangerous. This module brings both together.
+
+The module covers the chain of infection and how correct waste disposal breaks it. You will learn the Standard Infection Prevention and Control Precautions (SICPs) that apply to waste: safe management of equipment including decontamination, safe disposal of waste including sharps and spillages, and hand hygiene [citation:8].
+
+You will learn the specific infection risks associated with different waste streams: sharps and bloodborne viruses, infectious waste and cross-contamination, and the role of correct segregation in preventing healthcare-associated infections.
+
+The module covers spillage management: blood or blood-stained body fluid spills require immediate action, including preventing access, applying disinfectant, picking up congealed material, cleaning with disinfectant solution, and disposing of equipment and PPE correctly.
+
+The module includes a spillage response kit checklist and a spillage management protocol.
+MODULE 19 | Inspection Readiness: Preparing for EHO and Environment Agency Inspections
+DESC: Inspections are not something to fear—they are an opportunity to demonstrate compliance. But they require preparation. This module covers what inspectors look for, what documentation they expect, and how to present your waste management system confidently.
+
+You will learn the inspection framework: what Environmental Health Officers and Environment Agency officers typically ask for, what areas they want to see, and how they assess compliance. The module covers the most common compliance failures found in healthcare settings and how to avoid them.
+
+The module explains the role of the pre-acceptance audit in inspection: waste treatment facilities must obtain and assess audit reports from producers, and these reports may be reviewed by the Environment Agency [citation:17]. Your internal audit records should be consistent with what your waste contractor has on file.
+
+You will learn how to prepare: organising documentation, ensuring containers are correctly labelled, checking storage areas, and briefing staff on what to expect during an inspection.
+
+The module includes a mock inspection checklist and a preparation timeline.
+MODULE 20 | Healthcare Waste in Community and Domiciliary Settings
+DESC: Healthcare waste management is not confined to hospitals and clinics. Community healthcare providers, domiciliary care workers, and mobile practitioners generate waste that must be managed safely and compliantly wherever care is delivered.
+
+This module covers the unique challenges of community and domiciliary waste. Local guidance on management of waste at care level, e.g. domiciliary settings should be followed [citation:8]. You cannot simply wheel a bin to the door—you need portable containers, safe transport, and a plan for disposal at the end of the session.
+
+You will learn the requirements for community healthcare waste: using approved UN 3291 containers, ensuring safe transport, storing waste securely until it can be disposed of through the normal waste stream.
+
+The module covers the specific challenges of sharps in the community: small community boxes do not require a handle [citation:8], but they must still meet all other requirements for labelling, fill-line management, and safe disposal.
+
+The module includes a community waste kit checklist and a domiciliary waste protocol template.
+MODULE 21 | Healthcare Waste in Dental Practices, Care Homes, and Veterinary Settings
+DESC: Different healthcare settings generate different waste profiles. Dental practices produce amalgam waste. Care homes produce large volumes of offensive waste. Veterinary practices generate anatomical and infectious waste. This module covers the sector-specific requirements.
+
+You will learn the specific waste streams for each setting. Dental practices: amalgam waste requires specialist disposal with mercury suppressant containers [citation:23]. Care homes: large volumes of offensive waste (nappies, incontinence pads) require careful segregation to achieve 20:20:60 targets. Veterinary practices: anatomical waste, infectious waste, and sharps require the same HTM 07-01 compliance as human healthcare.
+
+The module explains the pre-acceptance audit requirements for these settings. Veterinary practices, dental practices, and laboratories that produce less than 5 tonnes of clinical waste per year require audits every 2 years [citation:17]. Care homes that do not provide nursing care do not require an audit report [citation:17].
+
+The module includes sector-specific waste guides and audit checklists for each setting.
+MODULE 22 | Confidential Waste and Secure Document Destruction in Healthcare
+DESC: Healthcare organisations handle some of the most sensitive information imaginable. When records are no longer needed, they cannot simply be thrown into general waste. Secure document disposal is essential for protecting patient confidentiality and complying with GDPR.
+
+This module covers confidential waste in healthcare. Confidential waste includes any material that contains information that would identify an individual patient, employee, or business-sensitive information [citation:5]. Examples include medical records, prescription information, referral letters, and HR files.
+
+You will learn the disposal requirements: confidential waste must be kept secure and protected against accidental loss, damage, or unauthorised access up until its final destruction [citation:5]. Destruction methods include shredding (cross-shredding as minimum), pulping, or incineration [citation:5].
+
+The module covers GDPR and BS EN15713 compliance: secure storage, employee screening, transportation procedures, destruction methods, and audit trails. Certificates of destruction provide documented proof that confidential information has been securely destroyed.
+
+The module includes a confidential waste audit checklist and a destruction certificate template.
+MODULE 23 | Waste Data, Reporting, and Continuous Improvement
+DESC: Compliance is not a destination—it is a journey. Continuous improvement requires data: measuring waste volumes, tracking segregation performance, monitoring costs, and using that data to drive improvement.
+
+This module covers waste data and reporting. You will learn what to measure: waste volumes by stream, segregation compliance rates, costs per collection, and carbon emissions. The NHS Clinical Waste Strategy includes key performance indicators: proportion of NHS providers that have implemented arrangements for segregation of offensive waste; quantity generated (kg per patient) for each waste stream; and proportion of providers achieving minimum 95% accuracy in maintaining and recording waste consignment and transfer documentation [citation:27].
+
+You will learn how to use data to drive improvement: identifying contamination hotspots, targeting training where it is needed, and right-sizing collection schedules.
+
+The module covers reporting requirements: what to report, to whom, and how often. You will learn how to present waste data to senior management, commissioners, and regulators.
+
+The module includes a waste data tracking template and a quarterly reporting dashboard.
+MODULE 24 | Incident Management: Needlestick Injuries, Spillages, and Reporting
+DESC: Even with the best systems, incidents happen. A needlestick injury. A spillage. A contamination event. How you respond determines whether a minor incident becomes a compliance failure or a demonstration of professional competence.
+
+This module covers incident management. You will learn the needlestick injury protocol: encourage bleeding, wash with soap and water, seek urgent medical advice, report and document. The Health and Safety (Sharp Instruments in Healthcare) Regulations 2013 require documentation and follow-up.
+
+The module covers spillage management for blood and body fluids: prevent access, apply disinfectant, pick up congealed material, clean with disinfectant solution, and dispose of equipment and PPE correctly.
+
+The module explains RIDDOR reporting: a report is required when a sharps injury involves a needle known to contain blood contaminated with a bloodborne virus. You will learn the thresholds, the reporting process, and how to document incidents.
+
+The module includes an incident report template and a root cause analysis framework for learning from incidents.
+MODULE 25 | Final Assessment and Certification: Demonstrating HTM 07-01 Competence
+DESC: The final module brings everything together. You will review the key concepts from all twenty-five modules, complete a comprehensive scenario-based assessment, and receive your Certificate of Completion in Healthcare Waste Management.
+
+The module begins with a revision of the core principles: the legal framework and Duty of Care; waste classification under HTM 07-01 and WM3; the colour-coding system for every stream; sharps, infectious, offensive, cytotoxic, medicinal, and anatomical waste management; the waste hierarchy and 20:20:60 targets; audits, documentation, and inspection readiness.
+
+The final assessment is a scenario-based quiz testing your ability to apply HTM 07-01 to real healthcare waste situations. You will be presented with scenarios drawn from across healthcare settings—hospitals, clinics, dental practices, care homes, community settings—and asked to make the correct classification, segregation, and disposal decisions.
+
+On successful completion, you receive your Certificate of Completion in Healthcare Waste Management: HTM 07-01 Compliance, Auditing & Sustainable Practice. This certificate demonstrates your competence to employers, commissioners, EHOs, and the Environment Agency.
+
+The module concludes with guidance on continuing professional development: how to stay updated with HTM 07-01 revisions, NHS Clinical Waste Strategy updates, and changes to waste regulations.
+FAQ 1 | Q: What is HTM 07-01 and who does it apply to?
+A: HTM 07-01 is the regulatory waste management guidance for all health and care settings in England and Wales, including waste classification, segregation, storage, packaging, transport, treatment, and disposal [citation:8]. It applies to all healthcare waste producers—NHS trusts, private hospitals, dental practices, care homes, veterinary clinics, community healthcare providers, and any other organisation generating healthcare waste. The 2023 version replaced the 2013 edition and details the environmental benefits of safe management and disposal [citation:1].
+FAQ 2 | Q: What is the 20:20:60 target and why does it matter?
+A: The 20:20:60 target is the NHS Clinical Waste Strategy segregation ratio: 20% or less of healthcare waste to high-temperature incineration, 20% or less to alternative treatment, and 60% or more to energy-from-waste or offensive waste [citation:3]. Achieving this target requires rigorous segregation of offensive waste away from clinical streams. It matters because it reduces costs, reduces carbon emissions, and is a key performance indicator for NHS providers [citation:27].
+FAQ 3 | Q: What colour bag is for offensive waste?
+A: Offensive/hygiene waste goes in a tiger bag—a yellow bag with a black stripe [citation:2][citation:4]. Offensive waste is waste that is not clinical waste, contains body fluids, secretions, or excretions, and falls within specific List of Waste codes [citation:8]. Energy from waste (municipal waste incineration) or landfill are acceptable disposal methods for carefully segregated offensive hygiene wastes [citation:2].
+FAQ 4 | Q: What is the difference between yellow and orange clinical waste bags?
+A: Yellow bags are for infectious waste requiring incineration: anatomical waste, diagnostic specimens, reagent or test vials containing chemicals, and waste contaminated with cytotoxic/cytostatic medicines [citation:4]. Orange bags are for infectious waste suitable for alternative treatment: waste that must not contain anatomical waste, chemicals, or medicines [citation:2]. Yellow stream waste must be incinerated. Orange stream waste may be treated by chemical or heat-based disinfection as an alternative to incineration [citation:2].
+FAQ 5 | Q: What sharps container colour should I use?
+A: Yellow-lidded containers are for sharps contaminated with or containing medicines or chemicals, including needles used for injections and syringes containing pharmaceutical residues [citation:20]. Orange-lidded containers are for sharps not contaminated with medical products but often with an infection hazard, such as phlebotomy needles and blood sample collection equipment [citation:20]. Purple-lidded containers are reserved exclusively for sharps contaminated with cytotoxic/cytostatic medicines [citation:20]. Yellow container with radioactive trefoil is for any sharps waste that may be contaminated by radiation [citation:20].
+FAQ 6 | Q: How full should a sharps container be before I change it?
+A: Sharps containers must be disposed of when the manufacturer's fill line is reached [citation:8]. Never wait until the container is completely full or difficult to close. Overfilling increases the risk of sharps injuries and spillages. The container must be securely closed, signed, and dated, and placed in a secondary container—not in a bag [citation:10].
+FAQ 7 | Q: What documentation must I keep for healthcare waste?
+A: You must retain waste transfer notes and consignment notes. Consignment notes must include a full written description of the waste including correct EWC code, segregation method, and quantities. Hazardous waste requires consignment notes tracking waste from producer through collection to disposal. Records must be maintained for the mandatory period (typically three years for hazardous waste). Container labels should clearly identify the waste type(s) present within, and the container should be tagged or labelled in a manner that identifies the facility and place of origin.
+FAQ 8 | Q: Do I need a pre-acceptance audit for my healthcare waste?
+A: Yes. Before waste arrives at a treatment facility, the operator must get a representative waste pre-acceptance audit report from the waste producer [citation:17]. The audit report must include a comparison of practice with the requirements of HTM 07-01 and WM3. For example, the medical practice should have an acceptable and working definition of cytotoxic and cytostatic waste where applicable, and an offensive waste stream for healthcare waste [citation:17]. Audit frequency depends on waste volume: every 12 months for producers of 5 tonnes or more per year; every 2 years for veterinary practices, dental practices, and laboratories producing less than 5 tonnes; every 5 years for other healthcare producers [citation:17].
+FAQ 9 | Q: What happens if I fail to segregate cytotoxic waste correctly?
+A: Failure to segregate cytotoxic and/or cytostatic medicines from other medicines will mean that the entire medicinal waste stream needs to be classified as hazardous [citation:4]. This has significant cost and compliance implications—a single cytotoxic item in a blue or yellow container contaminates the entire stream. Wastes containing cytotoxic or cytostatic medicines require high temperature incineration (at temperatures greater than 1,000°C) [citation:2]. The entire stream would need to be reclassified and sent for specialist disposal.
+FAQ 10 | Q: What is the waste hierarchy and how does it apply to healthcare?
+A: The waste hierarchy—reduce, reuse, recycle, recover, dispose—is central to HTM 07-01. HTM 07-01 outlines the Principles of Sustainable Waste Management, describing the core components of the Waste Hierarchy [citation:21]. The guidance aims to transform the management of clinical waste by eliminating unnecessary waste, finding innovative ways to reuse waste, and ensuring waste is processed in the most cost-effective, efficient, and sustainable way [citation:21]. The NHS Clinical Waste Strategy includes a target for 55% of non-clinical waste to be reused, recycled, or composted by 2031 [citation:22].
+FAQ 11 | Q: How should I manage a blood spillage in a healthcare setting?
+A: Prevent access to the area. Put on apron and gloves. Apply disinfectant granules to congeal the spill, or make up disinfectant solution at 10,000 ppm available chlorine and leave for at least two minutes. Use scoop and scraper or disposable paper towels to pick up congealed material and place in appropriate waste bag. Clean area thoroughly with disinfectant solution and dry. Dispose of equipment and PPE in waste bag. Damp-mop the affected area. Do not use mops to clean up blood.
+FAQ 12 | Q: What is the difference between clinical waste and hazardous waste?
+A: Clinical waste is defined as waste from a healthcare activity that contains viable microorganisms or their toxins known or reliably believed to cause disease, contains or is contaminated with a medicine containing a biologically active pharmaceutical agent, or is a sharp or body fluid contaminated with a dangerous substance [citation:8]. Hazardous waste is waste that is harmful to human health or the natural environment; the Hazardous Waste Regulations specifically list items that are considered hazardous waste [citation:8]. In line with HTM 07-01, clinical waste should always be considered as hazardous waste, except for certain exceptions such as segregated non-cytotoxic medicines and non-hazardous sharps [citation:23].
