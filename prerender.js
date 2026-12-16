@@ -301,6 +301,18 @@ function copyLearnFiles() {
   } catch (error) {
     console.warn('Warning: Could not copy learn files:', error.message);
   }
+
+  // generate-llms-full.cjs writes public/llms-full.txt after vite build has
+  // already copied public/, so dist would otherwise serve a stale file.
+  try {
+    const llmsSource = join(__dirname, 'public', 'llms-full.txt');
+    if (existsSync(llmsSource)) {
+      cpSync(llmsSource, join(__dirname, 'dist', 'llms-full.txt'));
+      console.log('llms-full.txt copied to dist/');
+    }
+  } catch (error) {
+    console.warn('Warning: Could not copy llms-full.txt:', error.message);
+  }
 }
 
 // Main prerender function
