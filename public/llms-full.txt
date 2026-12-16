@@ -23,6 +23,14 @@ Level: All Levels
 Duration: 3 modules, approx. 2.5 hours, self-paced
 Target audience: Tattoo studio owners, studio managers, senior artists
 
+### Syllabus
+
+#### Understanding Your Studio Waste Streams
+
+#### Setting Up Your Waste Stations
+
+#### Working with Waste Carriers and Keeping Records
+
 ---
 
 ## Certificate in Healthcare Waste Management: Compliance, Auditing, and the HTM 07-01 Framework
@@ -36,6 +44,18 @@ This comprehensive certificate course provides a deep dive into the essential re
 Level: All Levels
 Duration: 5 modules, approx. 4 hours, self-paced
 Target audience: Practice managers, clinic owners, compliance officers, senior practitioners
+
+### Syllabus
+
+#### The Legal Landscape of Healthcare Waste
+
+#### Demystifying HTM 07-01
+
+#### The Waste Hierarchy in Practice
+
+#### Mastering the Internal Waste Audit
+
+#### Preparing for External Inspection
 
 ---
 
@@ -51,6 +71,12 @@ Level: All Levels
 Duration: 2 modules, approx. 2 hours, self-paced
 Target audience: Piercing professionals, studio owners, body modification practitioners
 
+### Syllabus
+
+#### Cleaning, Disinfection, and Sterilisation
+
+#### Waste Management for Piercing Aftercare
+
 ---
 
 ## Clinical Waste Management for Acupuncturists: Sharps Safety, HTM 07-01 Compliance & Practice Audit
@@ -64,6 +90,28 @@ Master acupuncture clinical waste compliance. Sharps disposal, HTM 07-01 colour 
 Level: All Levels
 Duration: 10 modules, approx. 6-8 hours, self-paced
 Target audience: Acupuncturists in private practice, mobile practitioners conducting domiciliary visits, clinic owners and practice managers, multi-disciplinary practices employing acupuncturists, anyone preparing for local authority registration or EHO inspection
+
+### Syllabus
+
+#### The Legal Framework for Acupuncture Waste: Duty of Care, Byelaws, and Your Responsibilities
+
+#### Waste Classification for Acupuncturists: Clinical, Offensive, and Municipal Streams
+
+#### Sharps Safety and Disposal: Containers, Handling, and Needlestick Protocols
+
+#### Blood Spillage and Contaminated Waste: Protocols for Acupuncture Practice
+
+#### Setting Up Your Waste Management System: Bins, Storage, and Collection Contracts
+
+#### Mobile and Domiciliary Acupuncture: Waste Management on the Move
+
+#### Infection Control and Waste: The Inseparable Link
+
+#### Documentation, Audit, and Inspection Readiness
+
+#### Training Your Team and Building a Safety Culture
+
+#### Continuous Improvement and Sustainable Waste Practices
 
 ---
 
@@ -79,6 +127,14 @@ Level: All Levels
 Duration: 3 modules, approx. 2.5 hours, self-paced
 Target audience: Salon owners, clinic managers, aestheticians, beauty therapists, front-of-house staff
 
+### Syllabus
+
+#### Are You a Waste Producer? Understanding Your Legal Duties
+
+#### The Colour-Code System: What Goes Where
+
+#### Building Your Compliant Waste Management System
+
 ---
 
 ## Clinical Waste Management for Podiatry Practitioners
@@ -92,6 +148,14 @@ Podiatry is one of the highest-risk professions for clinical waste. This course 
 Level: All Levels
 Duration: 3 modules, approx. 2.5 hours, self-paced
 Target audience: Podiatrists, chiropodists, foot health practitioners, clinic owners
+
+### Syllabus
+
+#### Your Legal Duties as a Podiatry Practitioner
+
+#### The Colour-Code System for Podiatry
+
+#### Building Your Compliant Waste Management System
 
 ---
 
@@ -107,6 +171,18 @@ Level: All Levels
 Duration: 5 modules, approx. 3.5 hours, self-paced
 Target audience: Business owners, practice managers, sustainability leads
 
+### Syllabus
+
+#### From Compliance to Strategy: The Business Case for Sustainability
+
+#### Measuring Your Impact: Key Metrics for Waste and Resource Use
+
+#### Hands-On with GreenRegistry.org: Automating Your ESG Reporting
+
+#### From Data to Action: Identifying Opportunities for Resource Efficiency
+
+#### Telling Your Sustainability Story
+
 ---
 
 ## Infection Control and Waste Compliance for Salons & Clinics
@@ -120,6 +196,14 @@ Infection control and waste management are two sides of the same coin. This cour
 Level: All Levels
 Duration: 3 modules, approx. 2.5 hours, self-paced
 Target audience: Salon owners, clinic managers, aestheticians, hygiene leads
+
+### Syllabus
+
+#### The Principles of Infection Control in Beauty & Aesthetics
+
+#### Linking Infection Control to Waste Disposal
+
+#### Building Your Audit-Ready Hygiene & Waste Policy
 
 ---
 
@@ -135,6 +219,14 @@ Level: All Levels
 Duration: 3 modules, approx. 2.5 hours, self-paced
 Target audience: Podiatrists, chiropodists, clinic managers, foot health practitioners
 
+### Syllabus
+
+#### The Principles of Infection Control in Podiatry
+
+#### Linking Infection Control to Waste Disposal
+
+#### Building Your Audit-Ready Hygiene & Waste Policy
+
 ---
 
 ## Managing Hazardous Waste in Tattoo and Piercing Studios
@@ -148,6 +240,14 @@ Tattoo and piercing studios produce hazardous waste that goes beyond needles and
 Level: All Levels
 Duration: 3 modules, approx. 3 hours, self-paced
 Target audience: Studio owners, managers, senior artists responsible for compliance
+
+### Syllabus
+
+#### Identifying Hazardous Waste in Your Studio
+
+#### Safe Storage and Disposal of Hazardous Waste
+
+#### Compliance, Auditing, and Inspection Readiness
 
 ---
 
@@ -163,6 +263,12 @@ Level: All Levels
 Duration: 2 modules, approx. 2 hours, self-paced
 Target audience: Mobile podiatrists, domiciliary foot health practitioners
 
+### Syllabus
+
+#### Setting Up a Portable Waste System
+
+#### Transport, Storage, and Disposal
+
 ---
 
 ## Practical Waste Segregation and Staff Training for Healthcare Environments
@@ -176,6 +282,18 @@ This highly practical course is designed for you to become the in-house expert w
 Level: All Levels
 Duration: 5 modules, approx. 3.5 hours, self-paced
 Target audience: Lead practitioners, clinic managers, senior artists, team trainers
+
+### Syllabus
+
+#### Building a Culture of Safety
+
+#### The Art of Waste Segregation: A Visual Guide
+
+#### Train the Trainer: Delivering Effective Waste Safety Sessions
+
+#### Managing the Messy Stuff: Sharps, Spills, and Contaminated Items
+
+#### Keeping Standards High: Ongoing Monitoring and Refresher Training
 
 ---
 
@@ -191,6 +309,50 @@ Level: All Levels
 Duration: 3 modules, approx. 3 hours, self-paced
 Target audience: Aesthetic nurses, prescribers, injectable therapists, clinic owners
 
+### Syllabus
+
+#### The Injectable Waste Stream: What You Produce and Why It Matters
+
+#### Correct Disposal of Injectable Waste
+
+#### Documentation, Auditing, and Inspection Readiness
+
+---
+
+## Sharps Safety and Disposal for Aesthetic Practices: HTM 07-01 Compliance, Needlestick Protocols & Inspection Readiness
+
+URL: https://wasteinstitute.org/courses/sharps-safety-disposal-aesthetic-practices
+
+Description: Master sharps safety for aesthetic clinics. HTM 07-01 colour coding, needlestick injury protocols, sharps container selection & EHO inspection readiness. Certified course.
+
+Master sharps safety for aesthetic clinics. HTM 07-01 colour coding, needlestick injury protocols, sharps container selection & EHO inspection readiness. Certified course.
+
+Level: All Levels
+Duration: 10 modules, approx. 6-8 hours, self-paced
+Target audience: Injectable therapists and prescribers. Clinic owners and practice managers. Aesthetic nurses. Microblading and microneedling practitioners. Any practitioner using needles, blades, or other sharps in aesthetic treatments.
+
+### Syllabus
+
+#### The Legal Framework for Aesthetic Sharps: Regulations, Duties, and Liability
+
+#### HTM 07-01 Colour Coding for Aesthetic Sharps: Yellow, Orange, and Purple Explained
+
+#### Sharps Container Selection, Assembly, and Fill-Line Management
+
+#### Point-of-Use Disposal and Safe Handling: Eliminating Recapping and Cross-Room Carrying
+
+#### Needlestick Injury Protocol: Immediate Response, Risk Assessment, and RIDDOR Reporting
+
+#### Pharmaceutical and Cytotoxic Sharps: Botulinum Toxin, Dermal Fillers, and Specialised Waste Streams
+
+#### Storage, Collection, and Waste Transfer Documentation
+
+#### Training Your Team and Building a Sharps Safety Culture
+
+#### Internal Sharps Audit: Monitoring, Documentation, and Continuous Improvement
+
+#### Inspection Readiness and Sustainable Sharps Practices
+
 ---
 
 ## Sharps Safety and Disposal for Podiatrists
@@ -205,19 +367,11 @@ Level: All Levels
 Duration: 2 modules, approx. 2 hours, self-paced
 Target audience: Podiatrists, chiropodists, foot health practitioners who use sharps
 
----
+### Syllabus
 
-## Sharps Safety and Disposal in Aesthetic Practices
+#### Safe Sharps Handling in Podiatry
 
-URL: https://wasteinstitute.org/courses/sharps-safety-disposal-aesthetic-practices
-
-Description: Prevent needlestick injuries in your aesthetic practice. Learn safe sharps handling, correct container use, and injury response protocols.
-
-Needlestick injuries are one of the most common and most preventable accidents in aesthetic practice. This course gives you a complete, practical system for handling, using, and disposing of sharps safely. You will learn how to choose the right sharps container, how to use it correctly, what to do if someone gets injured, and how to train your team.
-
-Level: All Levels
-Duration: 2 modules, approx. 2 hours, self-paced
-Target audience: Injectable therapists, microblading artists, laser technicians, phlebotomists
+#### Choosing, Using, and Disposing of Sharps Containers
 
 ---
 
@@ -233,6 +387,12 @@ Level: All Levels
 Duration: 2 modules, approx. 2 hours, self-paced
 Target audience: Tattoo artists, piercing professionals, studio owners
 
+### Syllabus
+
+#### Safe Use of Single-Use Equipment
+
+#### Correct Disposal of Single-Use Equipment
+
 ---
 
 ## The "What Bin Does It Go In?" Guide for Salons & Clinics
@@ -246,6 +406,10 @@ This is the quick, practical, no-nonsense guide that answers the single most com
 Level: All Levels
 Duration: 1 module, approx. 1 hour, self-paced
 Target audience: Front-of-house staff, salon assistants, junior therapists, new starters
+
+### Syllabus
+
+#### The What Bin Does It Go In Guide
 
 ---
 

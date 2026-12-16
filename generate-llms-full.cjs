@@ -83,14 +83,19 @@ Contact: info@wasteinstitute.org | +44 1322 879087 | 82 James Carter Rd, Mildenh
     if (c.duration) out += `Duration: ${c.duration}\n`;
     if (c.target_audience) out += `Target audience: ${c.target_audience}\n`;
     out += `\n`;
-    if (c.syllabus && c.syllabus.modules) {
-      out += `### Syllabus\n\n`;
-      for (const m of c.syllabus.modules) {
-        out += `#### ${m.title}\n`;
-        if (m.topics) {
-          for (const t of m.topics) out += `- ${t}\n`;
+    if (c.syllabus) {
+      const items = Array.isArray(c.syllabus)
+        ? c.syllabus
+        : (c.syllabus.modules || []);
+      if (items.length) {
+        out += `### Syllabus\n\n`;
+        for (const m of items) {
+          out += `#### ${m.title}\n`;
+          if (m.topics) {
+            for (const t of m.topics) out += `- ${t}\n`;
+          }
+          out += `\n`;
         }
-        out += `\n`;
       }
     }
     out += `---\n\n`;
