@@ -164,10 +164,10 @@ function truncateSeo(value, max) {
 
 function routeMeta(route) {
   const staticMeta = {
-    '/': { title: 'Waste Institute | Clinical Waste Training for Beauty, Tattoo & Podiatry', description: 'Certified clinical waste management training for beauty, aesthetics, tattoo, and podiatry professionals. Powered by MediWaste. Enrol today.' },
-    '/about': { title: 'About Waste Institute | Clinical Waste Training Powered by MediWaste', description: 'Waste Institute provides certified clinical waste management training for beauty, tattoo, and podiatry professionals. Created by MediWaste.' },
+    '/': { title: 'Waste Institute | Clinical Waste Compliance Training for UK Professionals', description: 'Certified clinical waste management training for healthcare, beauty, tattoo, dental, veterinary and care home professionals. Powered by MediWaste. Enrol today.' },
+    '/about': { title: 'About Waste Institute | Clinical Waste Training Powered by MediWaste', description: 'Waste Institute provides certified clinical waste management training for healthcare, beauty, tattoo, dental, veterinary and care home professionals. Created by MediWaste.' },
     '/certification': { title: 'Certification | Waste Institute', description: 'Earn a recognised Certificate of Completion in clinical waste management. Display it in your clinic, show it to inspectors, and include it in your marketing.' },
-    '/courses': { title: 'Clinical Waste Management Courses | Waste Institute', description: 'Browse certified clinical waste management courses for beauty, aesthetics, tattoo, and podiatry professionals. Powered by MediWaste.' },
+    '/courses': { title: 'Clinical Waste Management Courses | Waste Institute', description: 'Browse certified clinical waste management courses for healthcare, beauty, tattoo, dental, veterinary and care home professionals. Powered by MediWaste.' },
     '/membership': { title: 'Membership Levels | Waste Institute', description: 'Join the Waste Institute professional community with membership options for students and waste management professionals.' },
     '/news': { title: 'News & Articles | Waste Institute', description: 'Read the latest waste management, circular economy, sustainability, and environmental compliance news.' },
     '/events': { title: 'Waste Management Events | Waste Institute', description: 'Discover upcoming waste management events, training sessions, and professional opportunities from Waste Institute.' },

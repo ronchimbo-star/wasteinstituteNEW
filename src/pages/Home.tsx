@@ -32,14 +32,14 @@ const SECTOR_PATHWAYS = [
     slug: 'beauty-aesthetics',
     name: 'Beauty & Aesthetics',
     icon: '💅',
-    description: 'For salon owners, clinic managers, aestheticians, and beauty therapists. Clinical waste, sharps safety, infection control, and ESG reporting.',
+    description: 'For salon owners, aestheticians, and beauty therapists. Clinical waste, chemical waste, sharps safety, infection control, and nail salon compliance.',
     color: 'from-rose-500 to-pink-600',
   },
   {
     slug: 'tattoo-piercing',
-    name: 'Tattoo & Piercing',
+    name: 'Tattoo, Piercing & Barbering',
     icon: '🎨',
-    description: 'For tattoo studio owners, piercing professionals, and senior artists. Waste setup, single-use equipment, hazardous waste, and cleaning protocols.',
+    description: 'For tattoo artists, piercers, and barbers. Council registration, EHO inspection prep, waste setup, hazardous waste, and byelaw compliance.',
     color: 'from-slate-600 to-gray-700',
   },
   {
@@ -48,6 +48,20 @@ const SECTOR_PATHWAYS = [
     icon: '🦶',
     description: 'For podiatrists, chiropodists, and foot health practitioners. Clinical waste, sharps safety, infection control, and mobile practice waste.',
     color: 'from-sky-500 to-blue-600',
+  },
+  {
+    slug: 'acupuncture',
+    name: 'Acupuncture',
+    icon: '📍',
+    description: 'For acupuncturists in clinic and on the move. Sharps safety, HTM 07-01 segregation, blood spill protocols, and practice audit readiness.',
+    color: 'from-amber-500 to-orange-600',
+  },
+  {
+    slug: 'cross-sector',
+    name: 'Healthcare & Duty of Care',
+    icon: '🏥',
+    description: 'For dental practices, veterinary clinics, care homes, and every waste producer. HTM 07-01 compliance, transfer notes, and inspection readiness.',
+    color: 'from-teal-500 to-emerald-600',
   },
 ];
 
@@ -116,7 +130,7 @@ export const HomePage = () => {
     "@type": "EducationalOrganization",
     "name": "Waste Institute",
     "url": "https://wasteinstitute.org",
-    "description": "Certified clinical waste management training for beauty, aesthetics, tattoo, and podiatry professionals. Powered by MediWaste.",
+    "description": "Certified clinical waste management training for healthcare, beauty, tattoo, dental, veterinary and care home professionals. Powered by MediWaste.",
     "email": "info@wasteinstitute.org",
     "telephone": "+441322879087",
     "address": {
@@ -135,8 +149,8 @@ export const HomePage = () => {
   return (
     <Layout>
       <SEO
-        title="Waste Institute | Clinical Waste Training for Beauty, Tattoo & Podiatry"
-        description="Certified clinical waste management training for beauty, aesthetics, tattoo, and podiatry professionals. Powered by MediWaste. Enrol today."
+        title="Waste Institute | Clinical Waste Compliance Training for UK Professionals"
+        description="Certified clinical waste management training for healthcare, beauty, tattoo, dental, veterinary and care home professionals. Powered by MediWaste. Enrol today."
         canonical="https://wasteinstitute.org/"
         structuredData={structuredData}
       />
@@ -149,10 +163,10 @@ export const HomePage = () => {
               Powered by MediWaste
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-              Certified Waste Management Training for Beauty, Aesthetics, Tattoo & Podiatry Professionals
+              Certified Clinical Waste Compliance Training for Every UK Practice
             </h1>
             <p className="text-xl sm:text-2xl mb-8 text-emerald-50">
-              Practical, compliance-focused online courses with verifiable certificates. Built by clinical waste experts at MediWaste.
+              Sector-specific courses for beauty salons, tattoo studios, dental and veterinary practices, care homes and more — with practical protocols and verifiable certificates.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -197,7 +211,7 @@ export const HomePage = () => {
               Choose your sector to find courses designed specifically for your practice
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {SECTOR_PATHWAYS.map((pathway) => (
               <Link
                 key={pathway.slug}
@@ -315,7 +329,7 @@ export const HomePage = () => {
               Trusted by MediWaste Clients Across the UK
             </h2>
             <p className="text-xl text-gray-600 mb-12">
-              Join hundreds of beauty salons, aesthetics clinics, tattoo studios, and podiatry practices who trust MediWaste for their clinical waste training and compliance.
+              Join hundreds of beauty salons, tattoo studios, dental practices, veterinary clinics, care homes and barber shops across the UK who trust MediWaste for their clinical waste training and compliance.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               {[
