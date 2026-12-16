@@ -11,71 +11,145 @@ Contact: info@wasteinstitute.org | +44 1322 879087 | 82 James Carter Rd, Mildenh
 
 # COURSES
 
-## Best Practice for Tattoo Studio Clinical Waste Setup
+## Best Practice for Tattoo Studio Clinical Waste Setup: HTM 07-01 Compliance, Sharps Disposal & Inspection Readiness
 
 URL: https://wasteinstitute.org/courses/best-practice-tattoo-studio-clinical-waste-setup
 
-Description: Set up your tattoo studio waste management from scratch. Learn waste stream classification, waste station setup, and waste carrier record-keeping.
+Description: Set up your tattoo studio's clinical waste system correctly. Sharps bins, ink disposal, yellow bags, byelaw compliance & EHO inspection. 12-module certified course.
 
-Tattoo studios produce a unique mix of clinical, offensive, and general waste. This course gives you a complete, practical system for setting up your studio's waste management from scratch or improving what you already have.
+Set up your tattoo studio's clinical waste system correctly. Sharps bins, ink disposal, yellow bags, byelaw compliance & EHO inspection. 12-module certified course.
 
 Level: All Levels
-Duration: 3 modules, approx. 2.5 hours, self-paced
-Target audience: Tattoo studio owners, studio managers, senior artists
+Duration: 12 modules, approx. 8-10 hours, self-paced
+Target audience: Tattoo studio owners and managers. Tattoo artists and apprentices. Piercers working within tattoo studios. Studio managers responsible for registration, byelaw compliance, and EHO inspections.
 
 ### Syllabus
 
-#### Understanding Your Studio Waste Streams
+#### The Legal Framework for Tattoo Studio Waste: Byelaws, Duty of Care, and Your Responsibilities
 
-#### Setting Up Your Waste Stations
+#### Waste Classification for Tattoo Studios: Clinical, Offensive, and Municipal Streams
 
-#### Working with Waste Carriers and Keeping Records
+#### Sharps Containers for Tattoo Studios: Selection, Positioning, and Fill-Line Management
+
+#### Point-of-Use Disposal and Safe Handling: Eliminating Recapping and Cross-Studio Carrying
+
+#### Ink, Pigment, and Chemical Waste: Managing Leftover Ink and Contaminated Consumables
+
+#### Gloves, Wipes, Paper Towels, and Barriers: The Contaminated Consumables Stream
+
+#### Setting Up Waste Stations at Each Workstation: Practical Studio Layout
+
+#### Storage, Labelling, and Collection: What Happens After the Bin is Full
+
+#### Byelaw Compliance: What Local Authorities Require from Tattoo Studios
+
+#### Working with Waste Carriers and Maintaining Documentation
+
+#### Training Your Team and Building a Waste Safety Culture
+
+#### Internal Audit, Inspection Readiness, and Continuous Improvement
 
 ---
 
-## Certificate in Healthcare Waste Management: Compliance, Auditing, and the HTM 07-01 Framework
+## Certificate in Healthcare Waste Management: HTM 07-01 Compliance, Auditing & Sustainable Practice Across Healthcare Sectors
 
 URL: https://wasteinstitute.org/courses/certificate-healthcare-waste-management-htm-07-01
 
-Description: Master healthcare waste compliance with HTM 07-01. Learn auditing techniques, waste hierarchy, and inspection preparation in this certificate course.
+Description: Comprehensive HTM 07-01 certificate course. Colour coding, waste hierarchy, audits, consignment notes, 20:20:60 targets & EHO inspection. 25-module certified training.
 
-This comprehensive certificate course provides a deep dive into the essential regulations governing healthcare waste, with a specific focus on HTM 07-01. You will learn auditing techniques and how to prepare for inspections.
+The complete UK certification in healthcare waste management. Master HTM 07-01 colour coding for every stream, waste classification under WM3, sharps and infectious waste protocols, offensive waste and the 20:20:60 target, internal and pre-acceptance audits, consignment notes, and EHO inspection readiness — across hospitals, clinics, dental practices, care homes, veterinary settings and community care. A 25-module certified course with practical tools, checklists and templates you can put to work immediately.
 
 Level: All Levels
-Duration: 5 modules, approx. 4 hours, self-paced
-Target audience: Practice managers, clinic owners, compliance officers, senior practitioners
+Duration: 25 modules, approx. 16-20 hours, self-paced
+Target audience: NHS trusts and private hospital waste leads. Practice and operations managers. Dental practices, care homes, and veterinary clinics. Community and domiciliary healthcare providers. Infection prevention and control teams. Anyone responsible for healthcare waste compliance, audits, or inspection readiness in a health or care setting.
 
 ### Syllabus
 
-#### The Legal Landscape of Healthcare Waste
+#### The Legal Framework for Healthcare Waste: Duty of Care, HTM 07-01, and the Regulatory Landscape
 
-#### Demystifying HTM 07-01
+#### Waste Classification Under HTM 07-01 and WM3: Clinical, Hazardous, Offensive, and Municipal
 
-#### The Waste Hierarchy in Practice
+#### The HTM 07-01 Colour-Coding System: Every Stream, Every Container, Every Rule
 
-#### Mastering the Internal Waste Audit
+#### Sharps Waste Management: Containers, Colour Codes, and Safe Disposal Protocols
 
-#### Preparing for External Inspection
+#### Infectious Waste: The Yellow and Orange Streams Explained
+
+#### Offensive/Hygiene Waste: The Tiger Bag Stream and the 20:20:60 Target
+
+#### Cytotoxic and Cytostatic Waste: The Purple Stream and High-Temperature Incineration
+
+#### Medicinal Waste: Blue Containers, Non-Hazardous Medicines, and Pharmaceutical Segregation
+
+#### Anatomical Waste: Red Containers and Recognisable Human Tissue
+
+#### The Waste Hierarchy and Sustainable Healthcare Waste Management
+
+#### Waste Minimisation, Segregation, and Storage: Practical Implementation
+
+#### Container Selection, Labelling, and Packaging: UN 3291 and Beyond
+
+#### Waste Audits: Internal Monitoring and Pre-Acceptance Audit Requirements
+
+#### Consignment Notes, Transfer Notes, and Waste Documentation
+
+#### Working with Waste Carriers and Treatment Facilities
+
+#### Healthcare Waste Policy: Developing and Implementing a Compliant Framework
+
+#### Staff Training and Competency: Building a Waste Safety Culture
+
+#### Infection Prevention and Control: The Link Between Waste and Infection Risk
+
+#### Inspection Readiness: Preparing for EHO and Environment Agency Inspections
+
+#### Healthcare Waste in Community and Domiciliary Settings
+
+#### Healthcare Waste in Dental Practices, Care Homes, and Veterinary Settings
+
+#### Confidential Waste and Secure Document Destruction in Healthcare
+
+#### Waste Data, Reporting, and Continuous Improvement
+
+#### Incident Management: Needlestick Injuries, Spillages, and Reporting
+
+#### Final Assessment and Certification: Demonstrating HTM 07-01 Competence
 
 ---
 
-## Cleaning & Disinfection Protocols for Piercing Aftercare
+## Cleaning & Disinfection Protocols for Piercing Aftercare: Infection Control, Waste Segregation & Studio Hygiene Compliance
 
 URL: https://wasteinstitute.org/courses/cleaning-disinfection-protocols-piercing-aftercare
 
-Description: Complete cleaning and disinfection protocols for piercing studios. Learn equipment handling, waste disposal, and maintaining a hygienic environment.
+Description: Master piercing studio cleaning and disinfection protocols. Aftercare waste disposal, contaminated consumables, sharps safety & EHO inspection readiness. 10-module certified course.
 
-This course covers the complete cleaning and disinfection protocols for piercing studios, including how to handle contaminated equipment, how to dispose of waste generated during piercing, and how to maintain a hygienic environment.
+Master piercing studio cleaning and disinfection protocols. Aftercare waste disposal, contaminated consumables, sharps safety & EHO inspection readiness. 10-module certified course.
 
 Level: All Levels
-Duration: 2 modules, approx. 2 hours, self-paced
-Target audience: Piercing professionals, studio owners, body modification practitioners
+Duration: 10 modules, approx. 6-8 hours, self-paced
+Target audience: Piercers and studio owners. Apprentices and trainee piercers. Studio managers responsible for cleaning schedules and waste streams. Guest artists and mobile piercers. Anyone accountable for hygiene and waste compliance in a body piercing studio.
 
 ### Syllabus
 
-#### Cleaning, Disinfection, and Sterilisation
+#### The Infection Control Foundation: Why Cleaning and Waste Are Inseparable in Piercing Practice
 
-#### Waste Management for Piercing Aftercare
+#### Cleaning vs. Disinfection vs. Sterilisation: What to Use, When, and on What
+
+#### Environmental Cleaning: Surfaces, Floors, Couches, and Treatment Areas
+
+#### Jewellery Handling, Sterilisation, and Waste: What Happens to Used Jewellery
+
+#### Contaminated Consumables: Gloves, Wipes, Cotton Buds, and Aftercare Waste
+
+#### Sharps and Needles: The Highest-Risk Waste Stream in Piercing
+
+#### Setting Up Waste Stations at Each Workstation: Practical Studio Layout
+
+#### Storage, Labelling, and Collection: What Happens After the Bin is Full
+
+#### Common Mistakes and How to Avoid Them: Real-World Piercing Scenarios
+
+#### Training Your Team and Building a Cleaning & Waste Safety Culture
 
 ---
 
@@ -115,73 +189,129 @@ Target audience: Acupuncturists in private practice, mobile practitioners conduc
 
 ---
 
-## Clinical Waste Management for Beauty Professionals
+## Clinical Waste Management for Beauty Professionals: HTM 07-01 Compliance, Sharps Safety & Salon Waste Audit
 
 URL: https://wasteinstitute.org/courses/clinical-waste-management-beauty-professionals
 
-Description: Learn your legal Duty of Care as a beauty salon or aesthetics clinic. Classify, segregate, store and dispose of clinical waste correctly.
+Description: Master clinical waste management for beauty salons. HTM 07-01 colour codes, sharps disposal, offensive waste rules & EHO inspection. 15-module certified course.
 
-If you run a beauty salon or aesthetics clinic, you are legally classified as a waste producer. That means you have a legal Duty of Care to classify, segregate, store, and dispose of your waste correctly. Getting it wrong can result in unlimited fines, closure, or prosecution. This course cuts through the confusion and gives you a clear, practical system for managing clinical waste in your business.
+Master clinical waste management for beauty salons. HTM 07-01 colour codes, sharps disposal, offensive waste rules & EHO inspection. 15-module certified course.
 
 Level: All Levels
-Duration: 3 modules, approx. 2.5 hours, self-paced
-Target audience: Salon owners, clinic managers, aestheticians, beauty therapists, front-of-house staff
+Duration: 15 modules, approx. 10-12 hours, self-paced
+Target audience: Beauty therapists and salon owners. Aesthetics practitioners offering injectables or skin-needling. Salon managers and receptionists handling waste duties. Home-based and mobile therapists. Anyone responsible for waste compliance in a beauty or aesthetics business.
 
 ### Syllabus
 
-#### Are You a Waste Producer? Understanding Your Legal Duties
+#### The Legal Framework for Beauty Salon Waste: Duty of Care, Byelaws, and Your Responsibilities
 
-#### The Colour-Code System: What Goes Where
+#### Waste Classification for Beauty Professionals: Clinical, Offensive, and Municipal Streams
 
-#### Building Your Compliant Waste Management System
+#### The HTM 07-01 Colour-Coding System: Orange, Yellow, Tiger, Purple, Blue, and Black
+
+#### Sharps Containers for Beauty Salons: Selection, Positioning, and Fill-Line Management
+
+#### Gloves, Aprons, and PPE: The Most Common Bin Confusion
+
+#### Cotton Pads, Wipes, Gauze, and Dressings: Bloodied vs. Non-Bloodied
+
+#### Waxing, Nail, and Chemical Waste: Specific Streams for Specific Treatments
+
+#### Injectable Waste: Botox, Fillers, and Cytotoxic Streams
+
+#### Point-of-Use Disposal and Safe Handling: Eliminating Recapping and Cross-Room Carrying
+
+#### Setting Up Waste Stations in Your Salon: Practical Layout and Workflow
+
+#### Storage, Labelling, and Collection: What Happens After the Bin is Full
+
+#### Byelaw Compliance: What Local Authorities Require from Beauty Salons
+
+#### Working with Waste Carriers and Maintaining Documentation
+
+#### Common Mistakes and How to Avoid Them: Real-World Beauty Salon Scenarios
+
+#### Training Your Team, Internal Audit, and Inspection Readiness
 
 ---
 
-## Clinical Waste Management for Podiatry Practitioners
+## Clinical Waste Management for Podiatry Practitioners: HTM 07-01 Compliance, Sharps Safety & Domiciliary Waste Protocol
 
 URL: https://wasteinstitute.org/courses/clinical-waste-management-podiatry-practitioners
 
-Description: Podiatry is one of the highest-risk professions for clinical waste. This course gives you a complete, practical system for managing clinical waste in your 
+Description: Master clinical waste management for podiatry practice. HTM 07-01 colour codes, sharps disposal, domiciliary waste rules & EHO inspection. 12-module certified course.
 
-Podiatry is one of the highest-risk professions for clinical waste. This course gives you a complete, practical system for managing clinical waste in your podiatry practice, whether you work from a clinic or as a mobile practitioner.
+Master clinical waste management for podiatry practice. HTM 07-01 colour codes, sharps disposal, domiciliary waste rules & EHO inspection. 12-module certified course.
 
 Level: All Levels
-Duration: 3 modules, approx. 2.5 hours, self-paced
-Target audience: Podiatrists, chiropodists, foot health practitioners, clinic owners
+Duration: 12 modules, approx. 8-10 hours, self-paced
+Target audience: Podiatrists and chiropodists. Foot health practitioners. Clinic owners and practice managers. Mobile and domiciliary practitioners. Podiatry assistants and reception staff. Anyone responsible for waste management in a podiatry practice.
 
 ### Syllabus
 
-#### Your Legal Duties as a Podiatry Practitioner
+#### The Legal Framework for Podiatry Waste: Duty of Care, HTM 07-01, and Professional Standards
 
-#### The Colour-Code System for Podiatry
+#### Waste Classification for Podiatry: Clinical, Offensive, and Municipal Streams
 
-#### Building Your Compliant Waste Management System
+#### The HTM 07-01 Colour-Coding System for Podiatry: Orange, Yellow, Tiger, Purple, Blue, and Black
+
+#### Sharps Containers for Podiatry: Selection, Positioning, and Fill-Line Management
+
+#### Point-of-Use Disposal and Safe Handling: Eliminating Recapping and Cross-Room Carrying
+
+#### Nail Clippings, Skin, and Tissue Waste: The Podiatry-Specific Waste Stream
+
+#### Gloves, Aprons, and PPE: The Most Common Bin Confusion
+
+#### Setting Up Waste Stations in Your Podiatry Practice: Practical Layout and Workflow
+
+#### Domiciliary and Mobile Podiatry: Waste Management on the Move
+
+#### Storage, Labelling, and Collection: What Happens After the Bin is Full
+
+#### Common Mistakes and How to Avoid Them: Real-World Podiatry Scenarios
+
+#### Training Your Team, Internal Audit, and Inspection Readiness
 
 ---
 
-## Data-Driven Sustainability: Optimising Waste Reporting and Resource Efficiency
+## Data-Driven Sustainability: Optimising Waste Reporting, ESG Metrics & Resource Efficiency for Healthcare Businesses
 
 URL: https://wasteinstitute.org/courses/data-driven-sustainability-waste-reporting
 
-Description: Turn waste data into business value. Learn sustainability metrics, ESG reporting with GreenRegistry.org, and resource efficiency for your practice.
+Description: Turn waste data into business value. ESG reporting, Scope 3 emissions, NHS 20:20:60 targets, GreenRegistry.org & supply chain data requests. 12-module certified course.
 
-This strategic course moves beyond compliance to show you how to turn your waste data into a powerful tool for business improvement, cost savings, and credible ESG reporting using GreenRegistry.org.
+Turn your waste data into business value. Learn to collect and audit the waste data you already hold, measure your segregation performance against the NHS 20:20:60 target, calculate carbon emissions per stream, respond credibly to customer and lender ESG requests, and produce a professional sustainability report with GreenRegistry.org. A 12-module certified course for healthcare businesses that want reporting to pay for itself.
 
 Level: All Levels
-Duration: 5 modules, approx. 3.5 hours, self-paced
-Target audience: Business owners, practice managers, sustainability leads
+Duration: 12 modules, approx. 8-10 hours, self-paced
+Target audience: Healthcare SME owners and directors. Practice and operations managers. Sustainability and ESG leads. Operations and quality managers who must answer customer, tender, or lender sustainability data requests across clinics, dental practices, care homes, and aesthetic businesses.
 
 ### Syllabus
 
-#### From Compliance to Strategy: The Business Case for Sustainability
+#### The Sustainability Reporting Landscape: UK SRS, SECR, and What Applies to Your Business
 
-#### Measuring Your Impact: Key Metrics for Waste and Resource Use
+#### Waste Data Fundamentals: What You Already Have and Where to Find It
 
-#### Hands-On with GreenRegistry.org: Automating Your ESG Reporting
+#### The NHS 20:20:60 Target: Measuring and Reporting Segregation Performance
 
-#### From Data to Action: Identifying Opportunities for Resource Efficiency
+#### Waste Carbon Footprint: Calculating Emissions from Your Waste Streams
 
-#### Telling Your Sustainability Story
+#### Responding to Supply Chain Data Requests: What Customers and Lenders Are Asking
+
+#### Using GreenRegistry.org to Generate Your First ESG Report
+
+#### From Data to Action: Identifying Waste Reduction and Cost Saving Opportunities
+
+#### Documentation and Audit Trails: Proving Your Data is Credible
+
+#### Communicating Your Sustainability Story: Marketing, Tenders, and Client Trust
+
+#### Scope 3 and Supply Chain: Engaging Your Own Suppliers for Better Data
+
+#### Continuous Improvement: Setting Targets, Monitoring Progress, and Re-Auditing
+
+#### Final Assessment and Certification: Demonstrating Data-Driven Sustainability Competence
 
 ---
 
@@ -207,115 +337,199 @@ Target audience: Salon owners, clinic managers, aestheticians, hygiene leads
 
 ---
 
-## Infection Control and Waste Compliance in Podiatry Practice
+## Infection Control and Waste Compliance in Podiatry Practice: Decontamination, High-Risk Foot Care & Clinical Waste Segregation
 
 URL: https://wasteinstitute.org/courses/infection-control-waste-compliance-podiatry
 
-Description: Combine infection control and waste management in podiatry. Learn cleaning, disinfection, sterilisation and audit-ready hygiene policies for your practice.
+Description: Master infection control and waste compliance in podiatry. Decontamination hierarchy, high-risk foot care, HPV wart protocols, sharps disposal & EHO inspection. 10-module certified course.
 
-Infection control and waste management are inseparable in podiatry. This course brings both together into one practical system, covering cleaning, disinfection, sterilisation, and correct waste disposal.
+Master infection control and waste compliance in podiatry. Decontamination hierarchy, high-risk foot care, HPV wart protocols, sharps disposal & EHO inspection. 10-module certified course.
 
 Level: All Levels
-Duration: 3 modules, approx. 2.5 hours, self-paced
-Target audience: Podiatrists, chiropodists, clinic managers, foot health practitioners
+Duration: 10 modules, approx. 6-8 hours, self-paced
+Target audience: Podiatrists and chiropodists. Foot health practitioners. Podiatry clinic owners and practice managers. Podiatry assistants and reception staff. Anyone responsible for infection control or waste management in a podiatry practice.
 
 ### Syllabus
 
-#### The Principles of Infection Control in Podiatry
+#### The Infection Control Foundation: Why Decontamination and Waste Are Inseparable in Podiatry
 
-#### Linking Infection Control to Waste Disposal
+#### The Decontamination Hierarchy: Single-Use, Single-Patient Use, Reusable, and Reprocessing
 
-#### Building Your Audit-Ready Hygiene & Waste Policy
+#### Cleaning, Disinfection, and Sterilisation: What to Use, When, and on What
+
+#### Environmental Cleaning: Surfaces, Floors, Couches, and Treatment Areas
+
+#### High-Risk Foot Care: Managing Infection Risk in Diabetic and Vascular Patients
+
+#### HPV Warts and Verrucae: Special Protocols for Podiatry
+
+#### Waste Segregation for Podiatry: Colour Coding, Containers, and Classification
+
+#### Personal Protective Equipment and Hand Hygiene: The First Line of Defence
+
+#### Documentation, Audit, and Inspection Readiness for Infection Control
+
+#### Final Assessment and Certification: Demonstrating Infection Control and Waste Competence
 
 ---
 
-## Managing Hazardous Waste in Tattoo and Piercing Studios
+## Managing Hazardous Waste in Tattoo & Piercing Studios: Chemical Safety, COSHH Compliance & Specialist Waste Streams
 
 URL: https://wasteinstitute.org/courses/managing-hazardous-waste-tattoo-piercing-studios
 
-Description: Learn to classify, store, and legally dispose of hazardous waste in tattoo and piercing studios. Covers compliance, auditing, and inspection readiness.
+Description: Master hazardous waste management in tattoo studios. Ink disposal, chemical waste, COSHH compliance, offensive waste 7kg rule & EHO inspection. 14-module certified course.
 
-Tattoo and piercing studios produce hazardous waste that goes beyond needles and bloodied wipes. This course gives you a complete understanding of hazardous waste in your studio, how to classify it, how to store it, and how to dispose of it legally.
+Master hazardous waste management in tattoo studios. Ink disposal, chemical waste, COSHH compliance, offensive waste 7kg rule & EHO inspection. 14-module certified course.
 
 Level: All Levels
-Duration: 3 modules, approx. 3 hours, self-paced
-Target audience: Studio owners, managers, senior artists responsible for compliance
+Duration: 14 modules, approx. 9-11 hours, self-paced
+Target audience: Tattoo artists and studio owners. Body piercers. Studio managers and apprentices handling waste duties. Guest and visiting artists. Anyone responsible for COSHH, hazardous waste, or inspection compliance in a tattoo or piercing studio.
 
 ### Syllabus
 
-#### Identifying Hazardous Waste in Your Studio
+#### The Legal Framework for Hazardous Waste in Tattoo Studios: Duty of Care, COSHH, and HTM 07-01
 
-#### Safe Storage and Disposal of Hazardous Waste
+#### Waste Classification for Tattoo Studios: Clinical, Offensive, Hazardous, and Municipal Streams
 
-#### Compliance, Auditing, and Inspection Readiness
+#### The HTM 07-01 Colour-Coding System for Tattoo Studios: Orange, Yellow, Tiger, Purple, Blue, and Black
+
+#### Sharps Containers for Tattoo Studios: Selection, Positioning, and Fill-Line Management
+
+#### Ink, Pigment, and Chemical Waste: Managing Leftover Ink and Contaminated Consumables
+
+#### Gloves, Wipes, Paper Towels, and Barriers: The Contaminated Consumables Stream
+
+#### Offensive Hygiene Waste: The Tiger Bag Stream and the 7kg Rule
+
+#### Chemical Waste and COSHH: Solvents, Disinfectants, and Hazardous Substances
+
+#### Point-of-Use Disposal and Safe Handling: Eliminating Recapping and Cross-Studio Carrying
+
+#### Setting Up Waste Stations at Each Workstation: Practical Studio Layout
+
+#### Storage, Labelling, and Collection: What Happens After the Bin is Full
+
+#### Working with Waste Carriers and Maintaining Documentation
+
+#### Common Mistakes and How to Avoid Them: Real-World Tattoo Studio Scenarios
+
+#### Internal Audit, Inspection Readiness, and Continuous Improvement
 
 ---
 
-## Mobile Podiatry: Managing Waste Safely on the Go
+## Mobile Podiatry: Managing Waste Safely on the Go — Domiciliary, Care Home & Community Waste Protocol
 
 URL: https://wasteinstitute.org/courses/mobile-podiatry-managing-waste-safely
 
-Description: Manage clinical waste as a mobile podiatrist. Learn portable waste systems, safe transport, and compliant disposal for domiciliary practice.
+Description: Master mobile podiatry waste management. Portable sharps containers, care home authorisation, vehicle storage & domiciliary disposal rules. 8-module certified course.
 
-Mobile podiatry brings unique waste management challenges. This course is designed specifically for mobile practitioners, covering portable waste systems, safe transport, and compliant disposal.
+Master mobile podiatry waste management. Portable sharps containers, care home authorisation, vehicle storage & domiciliary disposal rules. 8-module certified course.
 
 Level: All Levels
-Duration: 2 modules, approx. 2 hours, self-paced
-Target audience: Mobile podiatrists, domiciliary foot health practitioners
+Duration: 8 modules, approx. 5-6 hours, self-paced
+Target audience: Mobile and domiciliary podiatrists. Foot health practitioners visiting clients at home. Podiatrists working in care homes and residential settings. Community podiatry teams. Anyone practising podiatry outside a fixed clinic.
 
 ### Syllabus
 
-#### Setting Up a Portable Waste System
+#### The Regulatory Framework for Mobile Podiatry Waste: PRFHC Requirements and Domiciliary Rules
 
-#### Transport, Storage, and Disposal
+#### Setting Up Your Portable Waste Kit: Bins, Bags, and Containers for Mobile Work
+
+#### Sharps Management on the Move: Portable Containers and Safe Handling
+
+#### Care Home Authorisation: Getting Permission and Documenting Compliance
+
+#### Patient Permission: Domiciliary Waste Disposal and the Domestic Bin Rule
+
+#### Transport and Vehicle Storage: Keeping Waste Safe Between Visits
+
+#### End-of-Day Disposal: Returning to Base and Transferring to Your Waste Carrier
+
+#### Incident Management and Inspection Readiness for Mobile Practice
 
 ---
 
-## Practical Waste Segregation and Staff Training for Healthcare Environments
+## Practical Waste Segregation and Staff Training for Healthcare Environments: Sector-Specific Protocols for Clinics, Care Homes & Practices
 
 URL: https://wasteinstitute.org/courses/practical-waste-segregation-staff-training
 
-Description: Become the in-house waste training expert. Learn practical segregation, train-the-trainer techniques, and ongoing monitoring for healthcare teams.
+Description: Master practical waste segregation and staff training across healthcare settings. Sector-specific protocols for beauty clinics, care homes & dental practices.
 
-This highly practical course is designed for you to become the in-house expert who trains your entire team. It focuses on the "how" of waste segregation, turning complex regulations into simple, memorable actions.
+Master practical waste segregation and staff training across healthcare settings. Sector-specific protocols for beauty clinics, care homes, dental practices, acupuncture clinics & more. 16-module certified course.
 
 Level: All Levels
-Duration: 5 modules, approx. 3.5 hours, self-paced
-Target audience: Lead practitioners, clinic managers, senior artists, team trainers
+Duration: 16 modules, approx. 10-12 hours, self-paced
+Target audience: Clinic managers and practice owners. Lead nurses and infection control leads. Care home managers and senior carers. Dental practice managers. Aesthetic clinic owners. Anyone responsible for training staff on waste management in a healthcare setting.
 
 ### Syllabus
 
-#### Building a Culture of Safety
+#### The Business Case for Waste Segregation: Cost, Carbon, and Compliance
 
-#### The Art of Waste Segregation: A Visual Guide
+#### The HTM 07-01 Colour-Coding System: Every Stream, Every Container
 
-#### Train the Trainer: Delivering Effective Waste Safety Sessions
+#### The Decision Framework: How to Make the Right Bin Decision Every Time
 
-#### Managing the Messy Stuff: Sharps, Spills, and Contaminated Items
+#### Sharps Safety and Disposal: Containers, Handling, and Needlestick Protocols
 
-#### Keeping Standards High: Ongoing Monitoring and Refresher Training
+#### Waste Station Setup: Practical Layout for Every Setting
+
+#### Train the Trainer: Delivering Effective 15-Minute Waste Safety Sessions
+
+#### Sector Focus: Beauty & Aesthetics Clinics
+
+#### Sector Focus: Care Homes and Residential Settings
+
+#### Sector Focus: Dental Practices
+
+#### Sector Focus: Acupuncture and Complementary Therapies
+
+#### Sector Focus: Tattoo and Piercing Studios
+
+#### Sector Focus: Podiatry and Chiropody Practices
+
+#### Sector Focus: Veterinary Practices and Other Healthcare Settings
+
+#### Monitoring, Audit, and Continuous Improvement
+
+#### Building a Waste Safety Culture: Leadership, Communication, and Engagement
+
+#### Final Assessment and Certification: Demonstrating Waste Segregation Competence
 
 ---
 
-## Safe Waste Protocols for Injectable Therapies (Botox, Fillers)
+## Safe Waste Protocols for Injectable Therapies: Botox, Dermal Fillers & Cytotoxic Waste Compliance
 
 URL: https://wasteinstitute.org/courses/safe-waste-protocols-injectable-therapies
 
-Description: Master injectable waste protocols for Botox and fillers. Learn correct disposal, documentation and inspection readiness for aesthetic practices.
+Description: Master injectable waste protocols. Botox purple-lid cytotoxic bins, filler yellow-lid disposal, consignment notes & EHO inspection readiness. Certified course.
 
-Injectable therapies produce a specific and highly regulated waste stream. This course is designed specifically for practitioners offering botulinum toxin, dermal fillers, and other injectables. You will learn the exact protocols for waste generated before, during, and after treatment.
+Master injectable waste protocols for aesthetic clinics. Botox purple-lid cytotoxic bins, filler yellow-lid disposal, consignment notes & EHO inspection readiness. Certified course.
 
 Level: All Levels
-Duration: 3 modules, approx. 3 hours, self-paced
-Target audience: Aesthetic nurses, prescribers, injectable therapists, clinic owners
+Duration: 10 modules, approx. 6-8 hours, self-paced
+Target audience: Aesthetic nurses and prescribers. Injectable therapists. Clinic owners offering Botox and fillers. Practitioners adding injectables to their service menu. Anyone responsible for waste management in a clinic performing injectable treatments.
 
 ### Syllabus
 
-#### The Injectable Waste Stream: What You Produce and Why It Matters
+#### The Injectable Waste Landscape: Classification, Regulations, and Your Legal Duties
 
-#### Correct Disposal of Injectable Waste
+#### Cytotoxic Waste: Botulinum Toxin and the Purple-Lidded Stream
 
-#### Documentation, Auditing, and Inspection Readiness
+#### Medicinal Waste: Dermal Fillers, Skin Boosters, and the Yellow-Lidded Stream
+
+#### Unused, Expired, and Partially Used Product: Managing Pharmaceutical Waste
+
+#### Container Selection and Point-of-Use Disposal for Injectable Clinics
+
+#### Storage, Collection, and Hazardous Waste Documentation
+
+#### Avoiding Cross-Contamination: Keeping Purple and Yellow Streams Separate
+
+#### Training Your Team and Building an Injectable Waste Safety Culture
+
+#### Internal Audit: Monitoring Injectable Waste Compliance
+
+#### Inspection Readiness and Sustainable Injectable Waste Practices
 
 ---
 
@@ -355,61 +569,111 @@ Target audience: Injectable therapists and prescribers. Clinic owners and practi
 
 ---
 
-## Sharps Safety and Disposal for Podiatrists
+## Sharps Safety and Disposal for Podiatrists: Scalpel Blades, Needles, Rotary Burrs and Needlestick Injury Protocols
 
 URL: https://wasteinstitute.org/courses/sharps-safety-disposal-podiatrists
 
-Description: Learn safe sharps handling and disposal for podiatry. Covers scalpel blades, needles, nail nippers, and correct sharps container use in practice.
+Description: Master sharps safety in podiatry. Scalpel blade disposal, needle protocols, rotary burr hazards, needlestick injury response & sharps container compliance.
 
-Podiatrists use sharps every day: scalpel blades, needles, nail nippers, and more. This course gives you a complete, practical system for handling, using, and disposing of sharps safely.
+Master sharps safety in podiatry. Scalpel blade disposal, needle protocols, rotary burr hazards, needlestick injury response & sharps container compliance. 10-module certified course.
 
 Level: All Levels
-Duration: 2 modules, approx. 2 hours, self-paced
-Target audience: Podiatrists, chiropodists, foot health practitioners who use sharps
+Duration: 10 modules, approx. 6-8 hours, self-paced
+Target audience: Podiatrists and chiropodists. Foot health practitioners. Podiatry clinic owners and practice managers. Podiatry assistants and reception staff. Anyone responsible for sharps safety in a podiatry practice.
 
 ### Syllabus
 
-#### Safe Sharps Handling in Podiatry
+#### The Legal Framework for Sharps Safety in Podiatry: Regulations, Duties, and Liability
 
-#### Choosing, Using, and Disposing of Sharps Containers
+#### Identifying Sharps Hazards in Podiatry: Scalpel Blades, Needles, Nippers, and Rotary Burrs
+
+#### Sharps Container Selection, Assembly, and Fill-Line Management
+
+#### Safe Handling and Point-of-Use Disposal: Eliminating Recapping and Cross-Room Carrying
+
+#### Rotary Burrs and Nail Drills: Dust, Fume, and Special Precautions
+
+#### Needlestick Injury Protocol: Immediate Response, Risk Assessment, and RIDDOR Reporting
+
+#### Sharps Risk Assessment: Identifying Hazards, Evaluating Risks, and Implementing Controls
+
+#### Training Your Team and Building a Sharps Safety Culture
+
+#### Audit, Documentation, and Inspection Readiness
+
+#### Final Assessment and Certification: Demonstrating Sharps Safety Competence
 
 ---
 
-## Single-Use Equipment Safety: Needles, Inks, and Barriers
+## Single-Use Equipment Safety for Tattoo & Piercing: Needles, Inks, Barriers and Contaminated Waste Disposal
 
 URL: https://wasteinstitute.org/courses/single-use-equipment-safety-needles-inks-barriers
 
-Description: Master single-use equipment safety in tattoo and piercing. Learn correct selection, safe use, and proper disposal of needles, inks, and barriers.
+Description: Master single-use equipment safety in tattoo studios. Needle disposal, ink cap waste, barrier film, contaminated gloves & HTM 07-01 compliance. Certified course.
 
-Single-use equipment is the backbone of safe tattoo and piercing practice. This course covers the full lifecycle of single-use equipment: choosing it, using it safely, and disposing of it correctly.
+Master single-use equipment safety in tattoo studios. Needle disposal, ink cap waste, barrier film, contaminated gloves & HTM 07-01 compliance. 10-module certified course.
 
 Level: All Levels
-Duration: 2 modules, approx. 2 hours, self-paced
-Target audience: Tattoo artists, piercing professionals, studio owners
+Duration: 10 modules, approx. 6-8 hours, self-paced
+Target audience: Tattoo artists and apprentices. Piercing professionals. Studio owners and managers. Studio receptionists and front-of-house staff. Anyone responsible for waste management in a tattoo or piercing studio.
 
 ### Syllabus
 
-#### Safe Use of Single-Use Equipment
+#### The Single-Use Principle: Why Disposable Equipment is Mandatory and What Happens After Use
 
-#### Correct Disposal of Single-Use Equipment
+#### Needles, Cartridges, and Sharps: The Highest-Risk Waste Stream
+
+#### Ink Caps, Leftover Ink, and Pigment Waste: The Clinical Waste Stream
+
+#### Barrier Film, Protective Covers, and Plastic Wrap: Contaminated vs. Clean
+
+#### Gloves, Wipes, Paper Towels, and Cotton: The Contaminated Consumables Stream
+
+#### Needle Wrappers, Packaging, and General Waste: What Stays Out of the Clinical Stream
+
+#### Setting Up Disposal Points at Each Workstation: Practical Studio Layout
+
+#### Storage, Labelling, and Collection: What Happens After the Bin is Full
+
+#### Common Mistakes and How to Avoid Them: Real-World Scenarios
+
+#### Training Your Team and Building a Single-Use Safety Culture
 
 ---
 
-## The "What Bin Does It Go In?" Guide for Salons & Clinics
+## What Bin Does It Go In? Waste Segregation Guide for Salons & Clinics: HTM 07-01 Colour Coding, Sharps & Offensive Waste Explained
 
 URL: https://wasteinstitute.org/courses/what-bin-does-it-go-in-guide-salons-clinics
 
-Description: The quick practical guide answering the most common salon question: what bin does this go in? Real examples for front-of-house and new starters.
+Description: Stop guessing which bin. Master HTM 07-01 colour codes for salons & clinics. Gloves, wipes, needles, packaging & more. Quick-reference guide with certificate.
 
-This is the quick, practical, no-nonsense guide that answers the single most common question in every salon and clinic: "What bin does this go in?" Using real examples from a typical working day, this course takes you through every common item and tells you exactly where it belongs.
+Stop guessing which bin. Master HTM 07-01 colour codes for salons & clinics. Gloves, wipes, needles, packaging & more. Quick-reference guide with certificate.
 
 Level: All Levels
-Duration: 1 module, approx. 1 hour, self-paced
-Target audience: Front-of-house staff, salon assistants, junior therapists, new starters
+Duration: 10 modules, approx. 6-8 hours, self-paced
+Target audience: Beauty salon owners and therapists. Clinic managers and reception staff. Aesthetic practitioners adding skincare or injectable services. Cleaning and facilities staff in salon and clinic settings. Any team that needs to stop guessing which bin an item goes in.
 
 ### Syllabus
 
-#### The What Bin Does It Go In Guide
+#### The Colour-Coding System Explained: Why Bins Have Colours and What They Mean
+
+#### Gloves, Aprons, and PPE: The Most Common Bin Confusion
+
+#### Cotton Pads, Wipes, Gauze, and Dressings: Bloodied vs. Non-Bloodied
+
+#### Needles, Syringes, and Sharps: Which Container for Which Sharp?
+
+#### Packaging, Wrappers, and General Waste: What Can Go in the Black Bag?
+
+#### Medicinal and Cytotoxic Waste: Botox, Fillers, and Unused Product
+
+#### Offensive Hygiene Waste: The Tiger Bag Stream
+
+#### Storage, Labelling, and Collection: What Happens After the Bin is Full
+
+#### Common Mistakes and How to Avoid Them: Real-World Scenarios
+
+#### Training Your Team and Building a Segregation Culture
 
 ---
 
