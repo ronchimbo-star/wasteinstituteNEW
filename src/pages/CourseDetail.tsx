@@ -19,6 +19,7 @@ import {
   ShieldCheck,
   Users,
   Sparkles,
+  Lock,
 } from 'lucide-react';
 
 interface Course {
@@ -55,6 +56,7 @@ interface Lesson {
   resources: Array<{ name: string; url: string }>;
   display_order: number;
   duration: number;
+  content?: string;
 }
 
 interface ModuleWithLessons extends Module {
@@ -86,7 +88,7 @@ export default function CourseDetail() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const jumpToLesson = searchParams.get('lesson');
-  const { user, loading: authLoading } = useAuth();
+  const { user, loading: authLoading, isStaff } = useAuth();
   const lessonRefs = useRef<Record<string, HTMLElement | null>>({});
 
   const [course, setCourse] = useState<Course | null>(null);
@@ -106,7 +108,7 @@ export default function CourseDetail() {
     if (slug) {
       loadCourse();
     }
-  }, [slug, user]);
+  }, [slug, user, isStaff]);
 
   const loadCourse = async () => {
     setLoading(true);
@@ -126,7 +128,11 @@ export default function CourseDetail() {
 
       setCourse(courseData);
 
-      // Check enrollment status
+      // Check enrollment status. Lesson bodies are only fetched when the user
+      // is enrolled or staff; otherwise the public outline view is used, which
+      // carries no lesson content. The database enforces the same rule.
+      let canReadLessonContent = isStaff;
+
       if (user) {
         const { data: enrollment } = await supabase
           .from('course_enrollments')
@@ -137,6 +143,9 @@ export default function CourseDetail() {
 
         if (enrollment) {
           setEnrollmentStatus(enrollment.status);
+          if (enrollment.status === 'enrolled' || enrollment.status === 'completed') {
+            canReadLessonContent = true;
+          }
         }
       }
 
@@ -151,7 +160,7 @@ export default function CourseDetail() {
         const modulesWithLessons = await Promise.all(
           modulesData.map(async (module) => {
             const { data: lessonsData } = await supabase
-              .from('lessons')
+              .from(canReadLessonContent ? 'lessons' : 'lesson_outlines')
               .select('*')
               .eq('module_id', module.id)
               .order('display_order');
@@ -281,11 +290,8 @@ export default function CourseDetail() {
 
         setProgress((prev) => prev.filter((p) => p.lesson_id !== lessonId));
       } else {
-        const { error } = await supabase.from('user_progress').upsert({
-          user_id: user.id,
-          lesson_id: lessonId,
-          completed: true,
-          completed_at: new Date().toISOString(),
+        const { error } = await supabase.rpc('mark_lesson_complete', {
+          p_lesson: lessonId,
         });
 
         if (error) throw error;
@@ -450,7 +456,8 @@ export default function CourseDetail() {
     }
   ];
 
-  const isEnrolled = enrollmentStatus === 'enrolled';
+  const hasEnrollment = enrollmentStatus === 'enrolled' || enrollmentStatus === 'completed';
+  const canReadContent = hasEnrollment || isStaff;
 
   return (
     <Layout>
@@ -490,7 +497,7 @@ export default function CourseDetail() {
               <h1 className="text-3xl lg:text-4xl font-bold mb-4">{course.title}</h1>
               <p className="text-lg text-emerald-50 mb-6">{course.description}</p>
 
-              {user && totalLessons > 0 && (
+              {user && canReadContent && totalLessons > 0 && (
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 max-w-md">
                   <div className="flex items-center justify-between mb-3">
                     <span className="font-semibold">Your Progress</span>
@@ -531,7 +538,7 @@ export default function CourseDetail() {
                   <p className="text-sm text-gray-600">One-time payment</p>
                 </div>
 
-                {isEnrolled ? (
+                {hasEnrollment ? (
                   certificate ? (
                     <div className="bg-emerald-50 border-2 border-emerald-500 rounded-lg p-4 text-center">
                       <Award className="mx-auto text-emerald-600 mb-2" size={32} />
@@ -683,7 +690,7 @@ export default function CourseDetail() {
                             )}
                             <div className="flex items-center gap-4 text-sm text-gray-600">
                               <span>{totalInModule} {totalInModule === 1 ? 'lesson' : 'lessons'}</span>
-                              {user && (
+                              {user && canReadContent && (
                                 <span className="text-emerald-600 font-semibold">
                                   {moduleProgress}% Complete
                                 </span>
@@ -752,7 +759,7 @@ export default function CourseDetail() {
                                               {lesson.resources.length} resource(s)
                                             </div>
                                           )}
-                                          {lesson.content && (
+                                          {lesson.content ? (
                                             <button
                                               onClick={() => toggleLesson(lesson.id)}
                                               className="mt-2 inline-flex items-center gap-1 text-sm text-emerald-600 hover:text-emerald-700 font-medium transition-colors"
@@ -763,10 +770,15 @@ export default function CourseDetail() {
                                                 <><ChevronDown size={14} /> Read lesson</>
                                               )}
                                             </button>
+                                          ) : (
+                                            <div className="mt-2 inline-flex items-center gap-1.5 text-sm text-gray-500">
+                                              <Lock size={14} className="text-gray-400" />
+                                              {user ? 'Enrol to access this lesson' : 'Sign up and enrol to access'}
+                                            </div>
                                           )}
                                         </div>
 
-                                        {user && (
+                                        {user && canReadContent && (
                                           <button
                                             onClick={() => handleMarkComplete(lesson.id)}
                                             disabled={processingLesson === lesson.id}
@@ -807,21 +819,41 @@ export default function CourseDetail() {
               </div>
             )}
 
-            {!user && modules.length > 0 && (
+            {modules.length > 0 && !canReadContent && (
               <div className="mt-8 bg-emerald-50 border-2 border-emerald-500 rounded-xl p-8 text-center">
                 <Award className="mx-auto text-emerald-600 mb-4" size={48} />
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">
-                  Sign up to track your progress
-                </h3>
-                <p className="text-gray-700 mb-6">
-                  Create a free account to mark lessons as complete and earn your certificate
-                </p>
-                <Link
-                  to="/signup"
-                  className="inline-flex items-center gap-2 px-8 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-700 transition-colors"
-                >
-                  Create Free Account
-                </Link>
+                {user ? (
+                  <>
+                    <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                      Unlock the full course
+                    </h3>
+                    <p className="text-gray-700 mb-6">
+                      Enrol now to access all {totalLessons} lessons and earn your certificate
+                    </p>
+                    <button
+                      onClick={handleEnrol}
+                      disabled={enrolling}
+                      className="inline-flex items-center gap-2 px-8 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-700 transition-colors disabled:opacity-50"
+                    >
+                      {enrolling ? 'Redirecting...' : `Enrol Now for £${course.price}`}
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                      Sign up to track your progress
+                    </h3>
+                    <p className="text-gray-700 mb-6">
+                      Create a free account to mark lessons as complete and earn your certificate
+                    </p>
+                    <Link
+                      to="/signup"
+                      className="inline-flex items-center gap-2 px-8 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-700 transition-colors"
+                    >
+                      Create Free Account
+                    </Link>
+                  </>
+                )}
               </div>
             )}
           </div>
@@ -882,10 +914,10 @@ export default function CourseDetail() {
             </p>
             <button
               onClick={handleEnrol}
-              disabled={enrolling || isEnrolled}
+              disabled={enrolling || hasEnrollment}
               className="inline-flex items-center gap-2 px-8 py-4 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-700 transition-colors disabled:opacity-50"
             >
-              {enrolling ? 'Redirecting...' : isEnrolled ? 'Already Enrolled' : `Enrol Now for £${course.price}`}
+              {enrolling ? 'Redirecting...' : hasEnrollment ? 'Already Enrolled' : `Enrol Now for £${course.price}`}
             </button>
           </div>
         </div>
